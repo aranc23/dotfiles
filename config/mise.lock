@@ -588,6 +588,53 @@ url = "https://github.com/BurntSushi/ripgrep/releases/download/15.2.0/ripgrep-15
 url_api = "https://api.github.com/repos/BurntSushi/ripgrep/releases/assets/478119643"
 
 [[tools.ruby]]
+version = "3.2.10"
+backend = "core:ruby"
+specifiers = ["3.2.10"]
+
+[tools.ruby.options]
+compile = "false"
+precompiled_url = "jdx/ruby"
+ruby_build_repo = "https://github.com/rbenv/ruby-build.git"
+ruby_install = "false"
+
+[tools.ruby."platforms.linux-arm64"]
+checksum = "sha256:90e12f2fefea7436daf4a4fe8449e21d7ae03a27227357fd51a177b76dd5ef05"
+url = "https://github.com/jdx/ruby/releases/download/3.2.10-6/ruby-3.2.10.arm64_linux.tar.gz"
+provenance = "github-attestations"
+
+[tools.ruby."platforms.linux-arm64-musl"]
+checksum = "sha256:880acb05e08da8c559c56a13e512bae1b472da67c72ebb750c765f9c2134e689"
+url = "https://cache.ruby-lang.org/pub/ruby/3.2/ruby-3.2.10.tar.gz"
+
+[tools.ruby."platforms.linux-x64"]
+checksum = "sha256:c52759406384e0eb6deccbe3a2b4d818cc48d23c03e050aaa4f6ddb92b09a306"
+url = "https://github.com/jdx/ruby/releases/download/3.2.10-6/ruby-3.2.10.x86_64_linux.tar.gz"
+provenance = "github-attestations"
+
+[tools.ruby."platforms.linux-x64-musl"]
+checksum = "sha256:880acb05e08da8c559c56a13e512bae1b472da67c72ebb750c765f9c2134e689"
+url = "https://cache.ruby-lang.org/pub/ruby/3.2/ruby-3.2.10.tar.gz"
+
+[tools.ruby."platforms.macos-arm64"]
+checksum = "sha256:961fd29af7c211c2befb967bbb0f375719044e21a42bcce5f16bd23856741659"
+url = "https://github.com/jdx/ruby/releases/download/3.2.10-6/ruby-3.2.10.macos.tar.gz"
+provenance = "github-attestations"
+
+[tools.ruby."platforms.macos-x64"]
+checksum = "sha256:880acb05e08da8c559c56a13e512bae1b472da67c72ebb750c765f9c2134e689"
+url = "https://cache.ruby-lang.org/pub/ruby/3.2/ruby-3.2.10.tar.gz"
+
+[[tools.ruby]]
+version = "3.2.10"
+backend = "core:ruby"
+specifiers = ["3.2.10"]
+
+[tools.ruby."platforms.windows-x64"]
+checksum = "sha256:ea3e293100399dc56c8c18eebbd081d638857f1066a8951d97f0e00af4137d30"
+url = "https://github.com/oneclick/rubyinstaller2/releases/download/RubyInstaller-3.2.10-1/rubyinstaller-3.2.10-1-x64.7z"
+
+[[tools.ruby]]
 version = "3.4.13"
 backend = "core:ruby"
 specifiers = ["3"]
@@ -633,6 +680,50 @@ specifiers = ["3"]
 [tools.ruby."platforms.windows-x64"]
 checksum = "sha256:228d698c2311dee6207017634faac64a07b7208cdc7a6a50972c4b19d9153a42"
 url = "https://github.com/oneclick/rubyinstaller2/releases/download/RubyInstaller-3.4.13-1/rubyinstaller-3.4.13-1-x64.7z"
+
+[[tools.ruby]]
+version = "3.2.5"
+backend = "core:ruby"
+specifiers = ["3.2.5"]
+
+[tools.ruby.options]
+compile = "false"
+precompiled_url = "jdx/ruby"
+ruby_build_repo = "https://github.com/rbenv/ruby-build.git"
+ruby_install = "false"
+
+[tools.ruby."platforms.linux-arm64"]
+checksum = "sha256:ef0610b498f60fb5cfd77b51adb3c10f4ca8ed9a17cb87c61e5bea314ac34a16"
+url = "https://cache.ruby-lang.org/pub/ruby/3.2/ruby-3.2.5.tar.gz"
+
+[tools.ruby."platforms.linux-arm64-musl"]
+checksum = "sha256:ef0610b498f60fb5cfd77b51adb3c10f4ca8ed9a17cb87c61e5bea314ac34a16"
+url = "https://cache.ruby-lang.org/pub/ruby/3.2/ruby-3.2.5.tar.gz"
+
+[tools.ruby."platforms.linux-x64"]
+checksum = "sha256:ef0610b498f60fb5cfd77b51adb3c10f4ca8ed9a17cb87c61e5bea314ac34a16"
+url = "https://cache.ruby-lang.org/pub/ruby/3.2/ruby-3.2.5.tar.gz"
+
+[tools.ruby."platforms.linux-x64-musl"]
+checksum = "sha256:ef0610b498f60fb5cfd77b51adb3c10f4ca8ed9a17cb87c61e5bea314ac34a16"
+url = "https://cache.ruby-lang.org/pub/ruby/3.2/ruby-3.2.5.tar.gz"
+
+[tools.ruby."platforms.macos-arm64"]
+checksum = "sha256:ef0610b498f60fb5cfd77b51adb3c10f4ca8ed9a17cb87c61e5bea314ac34a16"
+url = "https://cache.ruby-lang.org/pub/ruby/3.2/ruby-3.2.5.tar.gz"
+
+[tools.ruby."platforms.macos-x64"]
+checksum = "sha256:ef0610b498f60fb5cfd77b51adb3c10f4ca8ed9a17cb87c61e5bea314ac34a16"
+url = "https://cache.ruby-lang.org/pub/ruby/3.2/ruby-3.2.5.tar.gz"
+
+[[tools.ruby]]
+version = "3.2.5"
+backend = "core:ruby"
+specifiers = ["3.2.5"]
+
+[tools.ruby."platforms.windows-x64"]
+checksum = "sha256:3e17f7e60834cfac4b2aae13677c19d3222b52bee328c3c22629246c00cd543c"
+url = "https://github.com/oneclick/rubyinstaller2/releases/download/RubyInstaller-3.2.5-1/rubyinstaller-3.2.5-1-x64.7z"
 
 [[tools.rust]]
 version = "1.100.0"
@@ -690,6 +781,7 @@ provenance = "cosign"
 version = "3.8"
 backend = "aqua:tmux/tmux-builds"
 specifiers = ["latest"]
+unsupported_platforms = ["windows-x64"]
 
 [tools.tmux."platforms.linux-arm64"]
 checksum = "sha256:f399311b1159705e69839eaf4f6f68c8b8540dc3a8538b87c30dedb9c3c7fc23"
