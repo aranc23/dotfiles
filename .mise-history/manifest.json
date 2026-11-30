@@ -262,6 +262,7 @@
     "home/.config/kitty": 448,
     "home/.config/systemd": 509,
     "home/.config/systemd/user": 509,
+    "home/.config/systemd/user/dev.mise.mise-history.service.d": 509,
     "home/.config/zellij": 509,
     "home/.perltidyrc": 384,
     "home/.poshthemes": 509,
