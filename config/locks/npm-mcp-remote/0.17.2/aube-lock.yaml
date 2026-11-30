@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       mcp-remote:
-        specifier: 0.16.7
-        version: 0.16.7
+        specifier: 0.17.2
+        version: 0.17.2
 
 packages:
 
@@ -181,8 +181,8 @@ packages:
     resolution: {integrity: sha512-/IXtbwEk5HTPyEwyKX6hGkYXxM9nbj64B+ilVJnC/R6B0pH5G4V3b0pVbL7DBj4tkhBAppbQUlf6F6Xl9LHu1g==}
     engines: {node: '>= 0.4'}
 
-  mcp-remote@0.16.7:
-    resolution: {integrity: sha512-mKYcD/mkD5yGlyc2fwU7zFkgGRxzEzBplPcLhoykgaqnQxW/IVC4ol6VHEqIhJkKDdmSNToI9MXiOXCsrsTjxA==}
+  mcp-remote@0.17.2:
+    resolution: {integrity: sha512-lpzdeJYWyKIMTnoe5UgV5CDzIMH+JK9UKMO0ied6bh8Lb/bVrQ7QM9uKhSsgnQvmnkrh3k7gGhEhCjziHlMV4Q==}
     hasBin: true
 
   media-typer@0.3.0:
@@ -519,7 +519,7 @@ snapshots:
 
   math-intrinsics@1.1.0: {}
 
-  mcp-remote@0.16.7:
+  mcp-remote@0.17.2:
     dependencies:
       express: 4.22.3
       open: 10.2.0
