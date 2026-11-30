@@ -260,6 +260,9 @@
     "home/.config/fnox": 448,
     "home/.config/fnox/config.toml": 384,
     "home/.config/kitty": 448,
+    "home/.config/systemd": 509,
+    "home/.config/systemd/user": 509,
+    "home/.config/systemd/user/dev.mise.mise-history.service.d": 509,
     "home/.config/zellij": 509,
     "home/.perltidyrc": 384,
     "home/.poshthemes": 509,
@@ -270,6 +273,8 @@
     "home/.tmux.conf": 384,
     "home/bin": 448,
     "home/bin/keychaintmux": 448,
+    "home/bin/org-sync": 488,
+    "home/bin/zfsmgr-send-all": 448,
     "home/bin/zpool-orphans": 360
   }
 }
