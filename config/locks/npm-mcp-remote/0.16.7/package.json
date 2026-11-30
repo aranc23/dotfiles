@@ -2,6 +2,10 @@
   "name": "mise-npm-install",
   "private": true,
   "dependencies": {
+<<<<<<<< 7c4ce1fa7190a481257a3364381899e9ac57bc41:config/locks/npm-mcp-remote/0.16.7/package.json
     "mcp-remote": "0.16.7"
+========
+    "mcp-remote": "0.17.2"
+>>>>>>>> c6c309137202e45502d3ee3e5377be2c9a2ade2b:config/locks/npm-mcp-remote/0.17.2/package.json
   }
 }
