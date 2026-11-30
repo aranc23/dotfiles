@@ -270,6 +270,7 @@
     "home/.tmux.conf": 384,
     "home/bin": 448,
     "home/bin/keychaintmux": 448,
+    "home/bin/zfsmgr-send-all": 448,
     "home/bin/zpool-orphans": 360
   }
 }
