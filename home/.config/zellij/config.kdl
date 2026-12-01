@@ -272,7 +272,12 @@ load_plugins {
     zellij:link
 }
 web_client {
+    font "monospace"
+}
+
+terminal {
     font "MesloLGM Nerd Font"
+    font_size 20.0
 }
  
 // Use a simplified UI without special fonts (arrow glyphs)
