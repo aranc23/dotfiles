@@ -117,24 +117,6 @@
       "variants": []
     },
     {
-      "path": "home/.ssh/config.d/beast.conf",
-      "autosave": true,
-      "encrypt": false,
-      "variants": []
-    },
-    {
-      "path": "home/.ssh/config.d/benway.conf",
-      "autosave": true,
-      "encrypt": false,
-      "variants": []
-    },
-    {
-      "path": "home/.ssh/config.d/lazarus.conf",
-      "autosave": true,
-      "encrypt": false,
-      "variants": []
-    },
-    {
       "path": "home/.ssh/crashland.sh",
       "autosave": true,
       "encrypt": false,
