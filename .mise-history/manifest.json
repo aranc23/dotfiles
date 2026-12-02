@@ -111,10 +111,13 @@
       "variants": []
     },
     {
-      "path": "home/.ssh/config.d/*.conf",
+      "path": "home/.ssh/config.d",
       "autosave": true,
       "encrypt": false,
-      "variants": []
+      "variants": [],
+      "include": [
+        "*.conf"
+      ]
     },
     {
       "path": "home/.ssh/crashland.sh",
