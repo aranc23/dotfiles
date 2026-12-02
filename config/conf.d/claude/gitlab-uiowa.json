@@ -1,16 +1,20 @@
 {
-"mcpServers": {
-      "gitlab-uiowa": {
-        "type": "stdio",
-        "command": "npx",
-        "args": [
-          "-y",
-          "@zereight/mcp-gitlab"
-        ],
-        "env": {
-          "GITLAB_PERSONAL_ACCESS_TOKEN": "${GITLAB_PERSONAL_ACCESS_TOKEN}",
-          "GITLAB_API_URL": "https://git.uiowa.edu/api/v4"
-        }
+  "mcpServers": {
+    "atlassian": {
+      "type": "http",
+      "url": "https://mcp.atlassian.com/v2/mcp"
+    },
+    "gitlab-uiowa": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@zereight/mcp-gitlab"
+      ],
+      "env": {
+        "GITLAB_PERSONAL_ACCESS_TOKEN": "${GITLAB_PERSONAL_ACCESS_TOKEN}",
+        "GITLAB_API_URL": "https://git.uiowa.edu/api/v4"
       }
     }
+  }
 }
