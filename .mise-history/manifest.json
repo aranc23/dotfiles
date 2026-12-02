@@ -284,6 +284,7 @@
     "home/.ssh": 448,
     "home/.ssh/campus.sh": 448,
     "home/.ssh/config": 384,
+    "home/.ssh/config.d": 448,
     "home/.ssh/crashland.sh": 448,
     "home/.ssh/mac-test-net.sh": 448,
     "home/.tmux.conf": 384,
