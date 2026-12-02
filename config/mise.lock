@@ -325,6 +325,52 @@ url = "https://github.com/voxpupuli/jig/releases/download/v2.5.1/jig_2.5.1_windo
 url_api = "https://api.github.com/repos/voxpupuli/jig/releases/assets/659264349"
 provenance = "github-attestations"
 
+[[tools.gitui]]
+version = "0.28.1"
+backend = "aqua:gitui-org/gitui"
+specifiers = ["latest"]
+
+[tools.gitui."platforms.linux-arm64"]
+checksum = "sha256:2a640da05b73e9152a7bf92bfd7c23acd9d60438f4f2cabb62357014a5fd7c28"
+checksum_source = "mise-versions"
+url = "https://github.com/gitui-org/gitui/releases/download/v0.28.1/gitui-linux-aarch64.tar.gz"
+url_api = "https://api.github.com/repos/gitui-org/gitui/releases/assets/380791456"
+
+[tools.gitui."platforms.linux-arm64-musl"]
+checksum = "sha256:2a640da05b73e9152a7bf92bfd7c23acd9d60438f4f2cabb62357014a5fd7c28"
+checksum_source = "mise-versions"
+url = "https://github.com/gitui-org/gitui/releases/download/v0.28.1/gitui-linux-aarch64.tar.gz"
+url_api = "https://api.github.com/repos/gitui-org/gitui/releases/assets/380791456"
+
+[tools.gitui."platforms.linux-x64"]
+checksum = "sha256:f6149b9ae203397158b0c89c13cfde718e7121d3d3cd2ebc597f93d6628d9b5b"
+url = "https://github.com/gitui-org/gitui/releases/download/v0.28.1/gitui-linux-x86_64.tar.gz"
+url_api = "https://api.github.com/repos/gitui-org/gitui/releases/assets/380787855"
+
+[tools.gitui."platforms.linux-x64-musl"]
+checksum = "sha256:f6149b9ae203397158b0c89c13cfde718e7121d3d3cd2ebc597f93d6628d9b5b"
+checksum_source = "mise-versions"
+url = "https://github.com/gitui-org/gitui/releases/download/v0.28.1/gitui-linux-x86_64.tar.gz"
+url_api = "https://api.github.com/repos/gitui-org/gitui/releases/assets/380787855"
+
+[tools.gitui."platforms.macos-arm64"]
+checksum = "sha256:3b519a593383841289361bacf579d4a222169aa7ebbdeae6cc449d488d8bb967"
+checksum_source = "mise-versions"
+url = "https://github.com/gitui-org/gitui/releases/download/v0.28.1/gitui-mac.tar.gz"
+url_api = "https://api.github.com/repos/gitui-org/gitui/releases/assets/380793603"
+
+[tools.gitui."platforms.macos-x64"]
+checksum = "sha256:3b519a593383841289361bacf579d4a222169aa7ebbdeae6cc449d488d8bb967"
+checksum_source = "mise-versions"
+url = "https://github.com/gitui-org/gitui/releases/download/v0.28.1/gitui-mac.tar.gz"
+url_api = "https://api.github.com/repos/gitui-org/gitui/releases/assets/380793603"
+
+[tools.gitui."platforms.windows-x64"]
+checksum = "sha256:fab116ccdf9ae4e17378db912d76cc26e60aefd2226f44e665120dea166867e4"
+checksum_source = "mise-versions"
+url = "https://github.com/gitui-org/gitui/releases/download/v0.28.1/gitui-win.tar.gz"
+url_api = "https://api.github.com/repos/gitui-org/gitui/releases/assets/380810989"
+
 [[tools.jq]]
 version = "1.8.2"
 backend = "aqua:jqlang/jq"
@@ -371,6 +417,53 @@ checksum = "sha256:a6fc67fedaf9128a3309a1e2ebb8b986aeccf70122ee46d2cb4849e423f0c
 url = "https://github.com/jqlang/jq/releases/download/jq-1.8.2/jq-windows-amd64.exe"
 url_api = "https://api.github.com/repos/jqlang/jq/releases/assets/453012788"
 provenance = "github-attestations"
+
+[[tools.lazyssh]]
+version = "0.3.0"
+backend = "aqua:Adembc/lazyssh"
+specifiers = ["latest"]
+
+[tools.lazyssh."platforms.linux-arm64"]
+checksum = "sha256:d859663160af7d7752ec7bccfa1b6dcff5cb2d2a03cfb1d04b3a1127171f5e35"
+checksum_source = "mise-versions"
+url = "https://github.com/Adembc/lazyssh/releases/download/v0.3.0/lazyssh_Linux_arm64.tar.gz"
+url_api = "https://api.github.com/repos/Adembc/lazyssh/releases/assets/302058523"
+
+[tools.lazyssh."platforms.linux-arm64-musl"]
+checksum = "sha256:d859663160af7d7752ec7bccfa1b6dcff5cb2d2a03cfb1d04b3a1127171f5e35"
+checksum_source = "mise-versions"
+url = "https://github.com/Adembc/lazyssh/releases/download/v0.3.0/lazyssh_Linux_arm64.tar.gz"
+url_api = "https://api.github.com/repos/Adembc/lazyssh/releases/assets/302058523"
+
+[tools.lazyssh."platforms.linux-x64"]
+checksum = "sha256:3e87196faf748905f98062040d5a0e056de0e0eb0247413b70c2fc03c3928ad9"
+checksum_source = "mise-versions"
+url = "https://github.com/Adembc/lazyssh/releases/download/v0.3.0/lazyssh_Linux_x86_64.tar.gz"
+url_api = "https://api.github.com/repos/Adembc/lazyssh/releases/assets/302058539"
+
+[tools.lazyssh."platforms.linux-x64-musl"]
+checksum = "sha256:3e87196faf748905f98062040d5a0e056de0e0eb0247413b70c2fc03c3928ad9"
+checksum_source = "mise-versions"
+url = "https://github.com/Adembc/lazyssh/releases/download/v0.3.0/lazyssh_Linux_x86_64.tar.gz"
+url_api = "https://api.github.com/repos/Adembc/lazyssh/releases/assets/302058539"
+
+[tools.lazyssh."platforms.macos-arm64"]
+checksum = "sha256:43163742c109e73f2b71db682fe04fb25dac23e132edd6cf93752b26b408e8c8"
+checksum_source = "mise-versions"
+url = "https://github.com/Adembc/lazyssh/releases/download/v0.3.0/lazyssh_Darwin_arm64.tar.gz"
+url_api = "https://api.github.com/repos/Adembc/lazyssh/releases/assets/302058543"
+
+[tools.lazyssh."platforms.macos-x64"]
+checksum = "sha256:8c06b27ddb51939570066682e4fcd55d2453cc6b6c6ca226cb617371f6a51279"
+checksum_source = "mise-versions"
+url = "https://github.com/Adembc/lazyssh/releases/download/v0.3.0/lazyssh_Darwin_x86_64.tar.gz"
+url_api = "https://api.github.com/repos/Adembc/lazyssh/releases/assets/302058549"
+
+[tools.lazyssh."platforms.windows-x64"]
+checksum = "sha256:ca4353a910e453deb5de68c95d83aa8738ff0e52c4bff919f6d74dc27560a1df"
+checksum_source = "mise-versions"
+url = "https://github.com/Adembc/lazyssh/releases/download/v0.3.0/lazyssh_Windows_x86_64.zip"
+url_api = "https://api.github.com/repos/Adembc/lazyssh/releases/assets/302058548"
 
 [[tools.node]]
 version = "26.14.0"

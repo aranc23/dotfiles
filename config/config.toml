@@ -31,6 +31,8 @@ node = "latest"
 "npm:mcp-remote" = "latest"
 "github:voxpupuli/jig" = "latest"
 "cargo:taplo-cli" = { version = "latest", features = "lsp" }
+gitui = "latest"
+lazyssh = "latest"
 
 [[tools.ruby]]
   version = "3"

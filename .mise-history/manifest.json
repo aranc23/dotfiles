@@ -105,6 +105,21 @@
       "variants": []
     },
     {
+      "path": "home/.ssh/config",
+      "autosave": true,
+      "encrypt": false,
+      "variants": []
+    },
+    {
+      "path": "home/.ssh/config.d",
+      "autosave": true,
+      "encrypt": false,
+      "variants": [],
+      "include": [
+        "*.conf"
+      ]
+    },
+    {
       "path": "home/.ssh/crashland.sh",
       "autosave": true,
       "encrypt": false,
@@ -268,6 +283,8 @@
     "home/.poshthemes": 509,
     "home/.ssh": 448,
     "home/.ssh/campus.sh": 448,
+    "home/.ssh/config": 384,
+    "home/.ssh/config.d": 448,
     "home/.ssh/crashland.sh": 448,
     "home/.ssh/mac-test-net.sh": 448,
     "home/.tmux.conf": 384,
