@@ -781,6 +781,53 @@ specifiers = ["3"]
 checksum = "sha256:228d698c2311dee6207017634faac64a07b7208cdc7a6a50972c4b19d9153a42"
 url = "https://github.com/oneclick/rubyinstaller2/releases/download/RubyInstaller-3.4.13-1/rubyinstaller-3.4.13-1-x64.7z"
 
+[[tools.ruby]]
+version = "3.2.5"
+backend = "core:ruby"
+specifiers = ["3.2.5"]
+
+[tools.ruby.options]
+compile = "false"
+precompiled_url = "jdx/ruby"
+ruby_build_repo = "https://github.com/rbenv/ruby-build.git"
+ruby_install = "false"
+
+[tools.ruby."platforms.linux-arm64"]
+checksum = "sha256:be6fe22e3d455007b5eb51a4957d3278aaae158d12ec7d3e3592e387509317a1"
+url = "https://github.com/jdx/ruby/releases/download/3.2.5-6/ruby-3.2.5.arm64_linux.tar.gz"
+provenance = "github-attestations"
+
+[tools.ruby."platforms.linux-arm64-musl"]
+checksum = "sha256:ef0610b498f60fb5cfd77b51adb3c10f4ca8ed9a17cb87c61e5bea314ac34a16"
+url = "https://cache.ruby-lang.org/pub/ruby/3.2/ruby-3.2.5.tar.gz"
+
+[tools.ruby."platforms.linux-x64"]
+checksum = "sha256:547ac5c4bd7a5532cf8e57d0e8b53473e284527cf0325ee9154d4d7fde183c23"
+url = "https://github.com/jdx/ruby/releases/download/3.2.5-6/ruby-3.2.5.x86_64_linux.tar.gz"
+provenance = "github-attestations"
+
+[tools.ruby."platforms.linux-x64-musl"]
+checksum = "sha256:ef0610b498f60fb5cfd77b51adb3c10f4ca8ed9a17cb87c61e5bea314ac34a16"
+url = "https://cache.ruby-lang.org/pub/ruby/3.2/ruby-3.2.5.tar.gz"
+
+[tools.ruby."platforms.macos-arm64"]
+checksum = "sha256:29012cf580000bd4576fb7f60ad7f50587817b37da1e36bdf458206f23a84029"
+url = "https://github.com/jdx/ruby/releases/download/3.2.5-6/ruby-3.2.5.macos.tar.gz"
+provenance = "github-attestations"
+
+[tools.ruby."platforms.macos-x64"]
+checksum = "sha256:ef0610b498f60fb5cfd77b51adb3c10f4ca8ed9a17cb87c61e5bea314ac34a16"
+url = "https://cache.ruby-lang.org/pub/ruby/3.2/ruby-3.2.5.tar.gz"
+
+[[tools.ruby]]
+version = "3.2.5"
+backend = "core:ruby"
+specifiers = ["3.2.5"]
+
+[tools.ruby."platforms.windows-x64"]
+checksum = "sha256:3e17f7e60834cfac4b2aae13677c19d3222b52bee328c3c22629246c00cd543c"
+url = "https://github.com/oneclick/rubyinstaller2/releases/download/RubyInstaller-3.2.5-1/rubyinstaller-3.2.5-1-x64.7z"
+
 [[tools.rust]]
 version = "1.100.1"
 backend = "core:rust"
@@ -831,6 +878,53 @@ provenance = "cosign"
 checksum = "sha256:a4a9a398858fe8b2ef72d9686d930bf7c5cece9be74ad83ac3b53cfdd70e6b1c"
 url = "https://github.com/getsops/sops/releases/download/v3.13.3/sops-v3.13.3.amd64.exe"
 url_api = "https://api.github.com/repos/getsops/sops/releases/assets/486808200"
+provenance = "cosign"
+
+[[tools.step]]
+version = "0.31.0"
+backend = "aqua:smallstep/cli"
+specifiers = ["latest"]
+
+[tools.step."platforms.linux-arm64"]
+checksum = "sha256:3252032aded050abe93a642681995d3e36c66eaf1979da1980bf71b5e8973516"
+url = "https://github.com/smallstep/cli/releases/download/v0.31.0/step_linux_arm64.tar.gz"
+url_api = "https://api.github.com/repos/smallstep/cli/releases/assets/589150310"
+provenance = "cosign"
+
+[tools.step."platforms.linux-arm64-musl"]
+checksum = "sha256:3252032aded050abe93a642681995d3e36c66eaf1979da1980bf71b5e8973516"
+url = "https://github.com/smallstep/cli/releases/download/v0.31.0/step_linux_arm64.tar.gz"
+url_api = "https://api.github.com/repos/smallstep/cli/releases/assets/589150310"
+provenance = "cosign"
+
+[tools.step."platforms.linux-x64"]
+checksum = "sha256:2bc654b26ca467848edb764620d6f17febea9d7d3629368b76dd20ce40c6ef32"
+url = "https://github.com/smallstep/cli/releases/download/v0.31.0/step_linux_amd64.tar.gz"
+url_api = "https://api.github.com/repos/smallstep/cli/releases/assets/589150302"
+provenance = "cosign"
+
+[tools.step."platforms.linux-x64-musl"]
+checksum = "sha256:2bc654b26ca467848edb764620d6f17febea9d7d3629368b76dd20ce40c6ef32"
+url = "https://github.com/smallstep/cli/releases/download/v0.31.0/step_linux_amd64.tar.gz"
+url_api = "https://api.github.com/repos/smallstep/cli/releases/assets/589150302"
+provenance = "cosign"
+
+[tools.step."platforms.macos-arm64"]
+checksum = "sha256:99b118794b31357ee9938d3e566aec73b74afad792477f279651a9dcedaa2da5"
+url = "https://github.com/smallstep/cli/releases/download/v0.31.0/step_darwin_arm64.tar.gz"
+url_api = "https://api.github.com/repos/smallstep/cli/releases/assets/589150231"
+provenance = "cosign"
+
+[tools.step."platforms.macos-x64"]
+checksum = "sha256:a53286b933c16aae2ac510b64a22c205153a9cba3510bd3f8326649a93e1d29f"
+url = "https://github.com/smallstep/cli/releases/download/v0.31.0/step_darwin_amd64.tar.gz"
+url_api = "https://api.github.com/repos/smallstep/cli/releases/assets/589150265"
+provenance = "cosign"
+
+[tools.step."platforms.windows-x64"]
+checksum = "sha256:f9388aaf4c190d1bb7b5606594a8ad0924d296d4753c2475cc811a4777913b80"
+url = "https://github.com/smallstep/cli/releases/download/v0.31.0/step_windows_amd64.zip"
+url_api = "https://api.github.com/repos/smallstep/cli/releases/assets/589150341"
 provenance = "cosign"
 
 [[tools.tmux]]
