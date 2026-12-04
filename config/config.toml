@@ -33,6 +33,7 @@ node = "latest"
 "cargo:taplo-cli" = { version = "latest", features = "lsp" }
 gitui = "latest"
 lazyssh = "latest"
+step = "latest"
 
 [[tools.ruby]]
   version = "3"
