@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       mcp-remote:
-        specifier: 0.17.2
-        version: 0.17.2
+        specifier: 0.17.4
+        version: 0.17.4
 
 packages:
 
@@ -181,8 +181,8 @@ packages:
     resolution: {integrity: sha512-/IXtbwEk5HTPyEwyKX6hGkYXxM9nbj64B+ilVJnC/R6B0pH5G4V3b0pVbL7DBj4tkhBAppbQUlf6F6Xl9LHu1g==}
     engines: {node: '>= 0.4'}
 
-  mcp-remote@0.17.2:
-    resolution: {integrity: sha512-lpzdeJYWyKIMTnoe5UgV5CDzIMH+JK9UKMO0ied6bh8Lb/bVrQ7QM9uKhSsgnQvmnkrh3k7gGhEhCjziHlMV4Q==}
+  mcp-remote@0.17.4:
+    resolution: {integrity: sha512-5bqtf0nucnv5/TG0MdklqwJBMVq+IjmOOV+sX0ANELPieg/PjCywH6zyhAU5CkB//9C2troyhqJ9VUXBIr17XA==}
     hasBin: true
 
   media-typer@0.3.0:
@@ -306,8 +306,8 @@ packages:
     resolution: {integrity: sha512-TkRKr9sUTxEH8MdfuCSP7VizJyzRNMjj2J2do2Jr3Kym598JVdEksuzPQCnlFPW4ky9Q+iA+ma9BGm06XQBy8g==}
     engines: {node: '>= 0.6'}
 
-  undici@7.30.2:
-    resolution: {integrity: sha512-mLyPQnHwUxaM/rideoK/+KL8DaAJLRl4aBCfmX444aCSLnIaomqPLtNRe2jdCYcsk5wZzXrDIQC8ZeYNRAYyIA==}
+  undici@7.30.3:
+    resolution: {integrity: sha512-Zlb+QdzEW3+j3Yt5GyAycC7nFHhrGQaZhK0C65WWslTvEh11sN3G5EkBkboFt+dcNZEGSFuK3XoDSq6YqmXo5Q==}
     engines: {node: '>=20.18.1'}
 
   unpipe@1.0.0:
@@ -519,12 +519,12 @@ snapshots:
 
   math-intrinsics@1.1.0: {}
 
-  mcp-remote@0.17.2:
+  mcp-remote@0.17.4:
     dependencies:
       express: 4.22.3
       open: 10.2.0
       strict-url-sanitise: 0.0.1
-      undici: 7.30.2
+      undici: 7.30.3
 
   media-typer@0.3.0: {}
 
@@ -652,7 +652,7 @@ snapshots:
       media-typer: 0.3.0
       mime-types: 2.1.35
 
-  undici@7.30.2: {}
+  undici@7.30.3: {}
 
   unpipe@1.0.0: {}
 
