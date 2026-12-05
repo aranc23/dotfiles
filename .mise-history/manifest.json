@@ -281,6 +281,7 @@
     "home/.config/fnox": 448,
     "home/.config/fnox/config.toml": 384,
     "home/.config/kitty": 448,
+    "home/.config/org-mcp": 509,
     "home/.config/systemd": 509,
     "home/.config/systemd/user": 509,
     "home/.config/systemd/user/dev.mise.mise-history.service.d": 509,
