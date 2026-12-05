@@ -103,53 +103,53 @@ url = "https://github.com/szaffarano/org-mcp-server/releases/download/org-cli-v0
 url_api = "https://api.github.com/repos/szaffarano/org-mcp-server/releases/assets/716647837"
 
 [[tools.org-mcp-server]]
-version = "org-mcp-server-v0.1.1"
+version = "org-mcp-server-v0.1.5"
 backend = "github:szaffarano/org-mcp-server"
-specifiers = ["org-mcp-server-v0.1.1"]
+specifiers = ["org-mcp-server-v0.1.5"]
 
 [tools.org-mcp-server.options]
 asset_pattern = "org-mcp-server-*.tar.gz"
 
 [tools.org-mcp-server."platforms.linux-arm64"]
-checksum = "sha256:f0a3a6b99cd0f44cda28b0db2ceda31e8ed3a7c89522c46e4eb37aefdbe37897"
+checksum = "sha256:06927f00f6c51168decbf2a46d3534716869e43b1bd6b31c50ac2740ff23eae1"
 checksum_source = "mise-versions"
-url = "https://github.com/szaffarano/org-mcp-server/releases/download/org-mcp-server-v0.1.1/org-mcp-server-x86_64-pc-windows-msvc.tar.gz"
-url_api = "https://api.github.com/repos/szaffarano/org-mcp-server/releases/assets/496433663"
+url = "https://github.com/szaffarano/org-mcp-server/releases/download/org-mcp-server-v0.1.5/org-mcp-server-x86_64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/szaffarano/org-mcp-server/releases/assets/716635348"
 
 [tools.org-mcp-server."platforms.linux-arm64-musl"]
-checksum = "sha256:f0a3a6b99cd0f44cda28b0db2ceda31e8ed3a7c89522c46e4eb37aefdbe37897"
+checksum = "sha256:06927f00f6c51168decbf2a46d3534716869e43b1bd6b31c50ac2740ff23eae1"
 checksum_source = "mise-versions"
-url = "https://github.com/szaffarano/org-mcp-server/releases/download/org-mcp-server-v0.1.1/org-mcp-server-x86_64-pc-windows-msvc.tar.gz"
-url_api = "https://api.github.com/repos/szaffarano/org-mcp-server/releases/assets/496433663"
+url = "https://github.com/szaffarano/org-mcp-server/releases/download/org-mcp-server-v0.1.5/org-mcp-server-x86_64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/szaffarano/org-mcp-server/releases/assets/716635348"
 
 [tools.org-mcp-server."platforms.linux-x64"]
-checksum = "sha256:f0a3a6b99cd0f44cda28b0db2ceda31e8ed3a7c89522c46e4eb37aefdbe37897"
-url = "https://github.com/szaffarano/org-mcp-server/releases/download/org-mcp-server-v0.1.1/org-mcp-server-x86_64-pc-windows-msvc.tar.gz"
-url_api = "https://api.github.com/repos/szaffarano/org-mcp-server/releases/assets/496433663"
+checksum = "sha256:06927f00f6c51168decbf2a46d3534716869e43b1bd6b31c50ac2740ff23eae1"
+url = "https://github.com/szaffarano/org-mcp-server/releases/download/org-mcp-server-v0.1.5/org-mcp-server-x86_64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/szaffarano/org-mcp-server/releases/assets/716635348"
 
 [tools.org-mcp-server."platforms.linux-x64-musl"]
-checksum = "sha256:f0a3a6b99cd0f44cda28b0db2ceda31e8ed3a7c89522c46e4eb37aefdbe37897"
+checksum = "sha256:06927f00f6c51168decbf2a46d3534716869e43b1bd6b31c50ac2740ff23eae1"
 checksum_source = "mise-versions"
-url = "https://github.com/szaffarano/org-mcp-server/releases/download/org-mcp-server-v0.1.1/org-mcp-server-x86_64-pc-windows-msvc.tar.gz"
-url_api = "https://api.github.com/repos/szaffarano/org-mcp-server/releases/assets/496433663"
+url = "https://github.com/szaffarano/org-mcp-server/releases/download/org-mcp-server-v0.1.5/org-mcp-server-x86_64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/szaffarano/org-mcp-server/releases/assets/716635348"
 
 [tools.org-mcp-server."platforms.macos-arm64"]
-checksum = "sha256:f0a3a6b99cd0f44cda28b0db2ceda31e8ed3a7c89522c46e4eb37aefdbe37897"
+checksum = "sha256:06927f00f6c51168decbf2a46d3534716869e43b1bd6b31c50ac2740ff23eae1"
 checksum_source = "mise-versions"
-url = "https://github.com/szaffarano/org-mcp-server/releases/download/org-mcp-server-v0.1.1/org-mcp-server-x86_64-pc-windows-msvc.tar.gz"
-url_api = "https://api.github.com/repos/szaffarano/org-mcp-server/releases/assets/496433663"
+url = "https://github.com/szaffarano/org-mcp-server/releases/download/org-mcp-server-v0.1.5/org-mcp-server-x86_64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/szaffarano/org-mcp-server/releases/assets/716635348"
 
 [tools.org-mcp-server."platforms.macos-x64"]
-checksum = "sha256:f0a3a6b99cd0f44cda28b0db2ceda31e8ed3a7c89522c46e4eb37aefdbe37897"
+checksum = "sha256:06927f00f6c51168decbf2a46d3534716869e43b1bd6b31c50ac2740ff23eae1"
 checksum_source = "mise-versions"
-url = "https://github.com/szaffarano/org-mcp-server/releases/download/org-mcp-server-v0.1.1/org-mcp-server-x86_64-pc-windows-msvc.tar.gz"
-url_api = "https://api.github.com/repos/szaffarano/org-mcp-server/releases/assets/496433663"
+url = "https://github.com/szaffarano/org-mcp-server/releases/download/org-mcp-server-v0.1.5/org-mcp-server-x86_64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/szaffarano/org-mcp-server/releases/assets/716635348"
 
 [tools.org-mcp-server."platforms.windows-x64"]
-checksum = "sha256:f0a3a6b99cd0f44cda28b0db2ceda31e8ed3a7c89522c46e4eb37aefdbe37897"
+checksum = "sha256:06927f00f6c51168decbf2a46d3534716869e43b1bd6b31c50ac2740ff23eae1"
 checksum_source = "mise-versions"
-url = "https://github.com/szaffarano/org-mcp-server/releases/download/org-mcp-server-v0.1.1/org-mcp-server-x86_64-pc-windows-msvc.tar.gz"
-url_api = "https://api.github.com/repos/szaffarano/org-mcp-server/releases/assets/496433663"
+url = "https://github.com/szaffarano/org-mcp-server/releases/download/org-mcp-server-v0.1.5/org-mcp-server-x86_64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/szaffarano/org-mcp-server/releases/assets/716635348"
 
 [[tools.watchexec]]
 version = "2.8.0"
