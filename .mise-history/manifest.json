@@ -45,6 +45,12 @@
       "variants": []
     },
     {
+      "path": "home/.config/org-mcp/config.toml",
+      "autosave": true,
+      "encrypt": false,
+      "variants": []
+    },
+    {
       "path": "home/.config/systemd/user/dev.mise.mise-history.service.d/keychain.conf",
       "autosave": true,
       "encrypt": false,
