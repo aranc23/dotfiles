@@ -7,6 +7,6 @@ org-mcp-server = "github:szaffarano/org-mcp-server"
 
 [tools]
 org-cli = { version = "org-cli-v0.1.4", asset_pattern = "org-cli-*.tar.gz", bin = "org-cli" }
-org-mcp-server = { version = "org-mcp-server-v0.1.1", asset_pattern = "org-mcp-server-*.tar.gz", bin = "org-mcp-server" }
+org-mcp-server = { version = "org-mcp-server-v0.1.5", asset_pattern = "org-mcp-server-*.tar.gz", bin = "org-mcp-server" }
 watchexec = "latest"
 "github:danielrobbins/keychain" = { version = "latest", asset_pattern = "keychain-*.pyz", bin = "keychain" }
