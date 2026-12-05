@@ -33,6 +33,7 @@ node = "latest"
 gitui = "latest"
 lazyssh = "latest"
 step = "latest"
+"github:szaffarano/org-mcp-server" = "latest"
 
 [[tools.ruby]]
   version = "3"
