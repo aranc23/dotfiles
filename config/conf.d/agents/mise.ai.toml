@@ -10,6 +10,7 @@ disable_tools = ["claude"]
 "~/.config/opencode/opencode.json/formatter" = { source = "opencode/formatter.json", merge = true, format = "json" }
 "~/.config/opencode/opencode.json/lsp" = { source = "opencode/lsp.json", merge = true, format = "json" }
 "~/.config/opencode/opencode.json/provider" = { source = "opencode/provider.json", merge = true, format = "json", template = "tera" }
+"~/.config/opencode/opencode.json/org-mcp" = { source = "opencode/org-mcp-server.json", merge = true, format = "json" }
 "~/.gemini/config/mcp_config.json/mcp" = { source = "agy/mcp.json", merge = true, format = "json", template = "tera"}
 #"~/.config/mise/conf.d/git.local.toml/seed" = { source = "templates/private.toml", template = "tera", merge = "missing" }
 # [bootstrap.secrets]

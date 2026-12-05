@@ -15,5 +15,10 @@
       },
       "disabled": false
     }
+  },
+  "org-mode": {
+    "command": "~/.local/share/mise/shims/org-mcp-server",
+    "args": [],
+    "env": {}
   }
 }
