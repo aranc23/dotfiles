@@ -1,11 +1,9 @@
 {
   "mcpServers": {
     "org-mode": {
-      "command": "/path/to/org-mcp-server",
+      "command": "~/.local/share/mise/shims/org-mcp-server",
       "args": [],
-      "env": {
-        "ORG_ORG__ORG_DIRECTORY": "/path/to/your/org/files"
-      }
+      "env": {}
     }
   }
 }
