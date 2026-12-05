@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "org-mode": {
+      "command": "/path/to/org-mcp-server",
+      "args": [],
+      "env": {
+        "ORG_ORG__ORG_DIRECTORY": "/path/to/your/org/files"
+      }
+    }
+  }
+}
