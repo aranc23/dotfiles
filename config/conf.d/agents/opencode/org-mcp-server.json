@@ -1,0 +1,11 @@
+{
+  "mcp": {
+    "org-mode": {
+      "type": "local",
+      "command": [
+        "~/.local/share/mise/shims/org-mcp-server"
+      ],
+      "enabled": true
+    }
+  }
+}
