@@ -255,6 +255,7 @@
     "config/locks": 509,
     "config/locks/mise.ai": 509,
     "config/locks/mise.ai/opencode": 509,
+    "config/locks/mise.ai/opencode/2.4.4~009061c2": 509,
     "config/locks/mise.ai/opencode/2.4.4~009061c2/aube-lock.yaml": 384,
     "config/locks/mise.ai/opencode/2.4.4~009061c2/package.json": 384,
     "config/locks/npm-mcp-remote": 509,
