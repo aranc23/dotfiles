@@ -3,3 +3,4 @@
 "~/.config/systemd/user/org-sync.service" = { mode = "track" }
 [tools]
 watchexec = "latest"
+"github:szaffarano/org-mcp-server" = "latest"
