@@ -6,7 +6,18 @@ org-cli = "github:szaffarano/org-mcp-server"
 org-mcp-server = "github:szaffarano/org-mcp-server"
 
 [tools]
-org-cli = { version = "org-cli-v0.1.4", asset_pattern = "org-cli-*.tar.gz", bin = "org-cli" }
-org-mcp-server = { version = "org-mcp-server-v0.1.5", asset_pattern = "org-mcp-server-*.tar.gz", bin = "org-mcp-server" }
+org-cli = { version = "org-cli-v0.1.4", bin = "org-cli", platforms = {
+  linux-x64 = { asset_pattern = "org-cli-x86_64-unknown-linux-gnu.tar.gz" },
+  linux-arm64 = { asset_pattern = "org-cli-aarch64-unknown-linux-gnu.tar.gz" },
+  macos-x64 = { asset_pattern = "org-cli-x86_64-apple-darwin.tar.gz" },
+  macos-arm64 = { asset_pattern = "org-cli-aarch64-apple-darwin.tar.gz" },
+} }
+
+org-mcp-server = { version = "org-mcp-server-v0.1.5", bin = "org-mcp-server", platforms = {
+  linux-x64 = { asset_pattern = "org-mcp-server-x86_64-unknown-linux-gnu.tar.gz" },
+  linux-arm64 = { asset_pattern = "org-mcp-server-aarch64-unknown-linux-gnu.tar.gz" },
+  macos-x64 = { asset_pattern = "org-mcp-server-x86_64-apple-darwin.tar.gz" },
+  macos-arm64 = { asset_pattern = "org-mcp-server-aarch64-apple-darwin.tar.gz" },
+} }
 watchexec = "latest"
 "github:danielrobbins/keychain" = { version = "latest", asset_pattern = "keychain-*.pyz", bin = "keychain" }
