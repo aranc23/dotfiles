@@ -14,11 +14,11 @@
         "Authorization": "Bearer {{ exec(command="~/.local/share/mise/shims/fnox -P github get GITHUB_PAT") | trim }}"
       },
       "disabled": false
+    },
+    "org-mode": {
+      "command": "~/.local/share/mise/shims/org-mcp-server",
+      "args": [],
+      "env": {}
     }
-  },
-  "org-mode": {
-    "command": "~/.local/share/mise/shims/org-mcp-server",
-    "args": [],
-    "env": {}
   }
 }
