@@ -45,6 +45,7 @@ step = "latest"
 "~/.bashrc" = { mode = "track" }
 "~/.config/kitty/kitty.conf" = { mode = "track" }
 "~/.config/mise" = { mode = "track" }
+"~/.config/org-mcp/config.toml" = { mode = "track" }
 "~/.config/zellij/config.kdl" = { mode = "track" }
 "~/.gitconfig/base" = { source = "dotfiles/.gitconfig", merge = true, format = "ini", template = "tera" }
 "~/.muttrc" = { mode = "track" }
