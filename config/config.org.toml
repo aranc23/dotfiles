@@ -1,8 +1,12 @@
 [dotfiles]
 "~/bin/org-sync" = { mode = "track" }
 "~/.config/systemd/user/org-sync.service" = { mode = "track" }
+[tool_alias]
+org-cli = "github:szaffarano/org-mcp-server"
+org-mcp-server = "github:szaffarano/org-mcp-server"
+
 [tools]
+org-cli = { version = "latest", asset_pattern = "org-cli-*.tar.gz", bin = "org-cli" }
+org-mcp-server = { version = "latest", asset_pattern = "org-mcp-server-*.tar.gz", bin = "org-mcp-server" }
 watchexec = "latest"
-#"github:szaffarano/org-mcp-server" = "latest"
-"github:szaffarano/org-mcp-server" = { version = "latest", asset_pattern = "org-cli-*.tar.gz", bin = "org-cli" }
 "github:danielrobbins/keychain" = { version = "latest", asset_pattern = "keychain-*.pyz", bin = "keychain" }
