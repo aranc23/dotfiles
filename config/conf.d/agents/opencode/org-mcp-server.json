@@ -3,7 +3,7 @@
     "org-mode": {
       "type": "local",
       "command": [
-        "~/.local/share/mise/shims/org-mcp-server"
+        "org-mcp-server"
       ],
       "enabled": true
     }
