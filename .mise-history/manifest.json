@@ -75,18 +75,6 @@
       "variants": []
     },
     {
-      "path": "home/.gemini/antigravity/skills",
-      "autosave": true,
-      "encrypt": false,
-      "variants": []
-    },
-    {
-      "path": "home/.gemini/skills",
-      "autosave": true,
-      "encrypt": false,
-      "variants": []
-    },
-    {
       "path": "home/.muttrc",
       "autosave": true,
       "encrypt": false,
