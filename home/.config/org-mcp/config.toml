@@ -1,7 +1,11 @@
 [org]
 org_directory = "~/org/"
 org_default_notes_file = "personal.org"
-org_agenda_files = ["agenda-files.txt"]
+org_agenda_files = [
+  "csg.org",
+  "calendar.org",
+  "personal.org",
+]
 org_todo_keywords = ["TODO", "|", "DONE"]
 # Auto-prepend :CREATED: property on capture (default: true)
 org_auto_created_property = true
