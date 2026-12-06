@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "notmuch": {
+      "type": "stdio",
+      "command": "uvx",
+      "args": [
+        "--prerelease=allow",
+        "mcp-server-notmuch"
+      ],
+      "env": {}
+    }
+  }
+}
