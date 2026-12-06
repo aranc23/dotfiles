@@ -45,6 +45,12 @@
       "variants": []
     },
     {
+      "path": "home/.config/org-mcp/config.toml",
+      "autosave": true,
+      "encrypt": false,
+      "variants": []
+    },
+    {
       "path": "home/.config/systemd/user/dev.mise.mise-history.service.d/keychain.conf",
       "autosave": true,
       "encrypt": false,
@@ -64,6 +70,18 @@
     },
     {
       "path": "home/.forward",
+      "autosave": true,
+      "encrypt": false,
+      "variants": []
+    },
+    {
+      "path": "home/.gemini/antigravity/skills",
+      "autosave": true,
+      "encrypt": false,
+      "variants": []
+    },
+    {
+      "path": "home/.gemini/skills",
       "autosave": true,
       "encrypt": false,
       "variants": []
@@ -255,13 +273,13 @@
     "config/locks": 509,
     "config/locks/mise.ai": 509,
     "config/locks/mise.ai/opencode": 509,
-    "config/locks/mise.ai/opencode/2.4.3~009061c2": 509,
-    "config/locks/mise.ai/opencode/2.4.3~009061c2/aube-lock.yaml": 384,
-    "config/locks/mise.ai/opencode/2.4.3~009061c2/package.json": 384,
+    "config/locks/mise.ai/opencode/2.4.4~009061c2": 509,
+    "config/locks/mise.ai/opencode/2.4.4~009061c2/aube-lock.yaml": 384,
+    "config/locks/mise.ai/opencode/2.4.4~009061c2/package.json": 384,
     "config/locks/npm-mcp-remote": 509,
-    "config/locks/npm-mcp-remote/0.17.2": 509,
-    "config/locks/npm-mcp-remote/0.17.2/aube-lock.yaml": 384,
-    "config/locks/npm-mcp-remote/0.17.2/package.json": 384,
+    "config/locks/npm-mcp-remote/0.17.4": 448,
+    "config/locks/npm-mcp-remote/0.17.4/aube-lock.yaml": 384,
+    "config/locks/npm-mcp-remote/0.17.4/package.json": 384,
     "config/mise.ag.lock": 384,
     "config/mise.ai.lock": 384,
     "config/mise.claude.lock": 384,
@@ -275,10 +293,17 @@
     "home/.config/fnox": 448,
     "home/.config/fnox/config.toml": 384,
     "home/.config/kitty": 448,
+    "home/.config/org-mcp": 509,
     "home/.config/systemd": 509,
     "home/.config/systemd/user": 509,
     "home/.config/systemd/user/dev.mise.mise-history.service.d": 509,
     "home/.config/zellij": 509,
+    "home/.gemini/antigravity": 509,
+    "home/.gemini/antigravity/skills": 509,
+    "home/.gemini/antigravity/skills/org-agenda": 509,
+    "home/.gemini/antigravity/skills/org-capture": 509,
+    "home/.gemini/antigravity/skills/org-search": 509,
+    "home/.gemini/antigravity/skills/org-update-todo": 509,
     "home/.perltidyrc": 384,
     "home/.poshthemes": 509,
     "home/.ssh": 448,
