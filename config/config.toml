@@ -47,6 +47,8 @@ step = "latest"
 "~/.config/mise" = { mode = "track" }
 "~/.config/org-mcp/config.toml" = { mode = "track" }
 "~/.config/zellij/config.kdl" = { mode = "track" }
+"~/.gemini/antigravity/skills" = { mode = "track" }
+"~/.gemini/skills" = { mode = "track" }
 "~/.gitconfig/base" = { source = "dotfiles/.gitconfig", merge = true, format = "ini", template = "tera" }
 "~/.muttrc" = { mode = "track" }
 "~/.notmuch-config" = { mode = "track" }
