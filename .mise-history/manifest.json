@@ -248,7 +248,8 @@
     "**/.#*",
     "~/.config/mise/config.local.toml",
     "~/.config/mise/*.local.toml",
-    "/home/spin/.mise/config/age.txt"
+    "/home/spin/.mise/config/age.txt",
+    "~/.claude/skills/synced/**"
   ],
   "recipients": [],
   "permissions": {
