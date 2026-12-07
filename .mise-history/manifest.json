@@ -32,6 +32,12 @@
       "variants": []
     },
     {
+      "path": "home/.claude/skills",
+      "autosave": true,
+      "encrypt": false,
+      "variants": []
+    },
+    {
       "path": "home/.config/fnox/config.toml",
       "autosave": true,
       "encrypt": false,
@@ -248,7 +254,9 @@
     "**/.#*",
     "~/.config/mise/config.local.toml",
     "~/.config/mise/*.local.toml",
-    "/home/spin/.mise/config/age.txt"
+    "/home/spin/.mise/config/age.txt",
+    "~/.claude/skills/synced/**",
+    "~/.claude/skills/.trash/**"
   ],
   "recipients": [],
   "permissions": {
@@ -289,6 +297,10 @@
     "config/mise.zfs.lock": 384,
     "home/.bao": 384,
     "home/.bash_profile": 384,
+    "home/.claude": 448,
+    "home/.claude/skills": 448,
+    "home/.claude/skills/git-issue-workflow": 448,
+    "home/.claude/skills/git-issue-workflow/SKILL.md": 384,
     "home/.config": 448,
     "home/.config/fnox": 448,
     "home/.config/fnox/config.toml": 384,
@@ -300,6 +312,8 @@
     "home/.config/zellij": 509,
     "home/.gemini/antigravity": 509,
     "home/.gemini/antigravity/skills": 509,
+    "home/.gemini/antigravity/skills/git-issue-workflow": 448,
+    "home/.gemini/antigravity/skills/git-issue-workflow/SKILL.md": 384,
     "home/.gemini/antigravity/skills/org-agenda": 509,
     "home/.gemini/antigravity/skills/org-capture": 509,
     "home/.gemini/antigravity/skills/org-search": 509,
