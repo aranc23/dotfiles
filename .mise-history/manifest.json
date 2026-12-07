@@ -255,7 +255,8 @@
     "~/.config/mise/config.local.toml",
     "~/.config/mise/*.local.toml",
     "/home/spin/.mise/config/age.txt",
-    "~/.claude/skills/synced/**"
+    "~/.claude/skills/synced/**",
+    "~/.claude/skills/.trash/**"
   ],
   "recipients": [],
   "permissions": {
@@ -298,17 +299,6 @@
     "home/.bash_profile": 384,
     "home/.claude": 448,
     "home/.claude/skills": 448,
-    "home/.claude/skills/.trash": 448,
-    "home/.claude/skills/.trash/1796404202898-2180897-76b11e09dbc56f236df87676cb5cceee-zQHvif": 448,
-    "home/.claude/skills/.trash/1796404202898-2180897-76b11e09dbc56f236df87676cb5cceee-zQHvif/artifact-emulator": 448,
-    "home/.claude/skills/.trash/1796404202898-2180897-76b11e09dbc56f236df87676cb5cceee-zQHvif/artifact-emulator/LICENSE.txt": 384,
-    "home/.claude/skills/.trash/1796404202898-2180897-76b11e09dbc56f236df87676cb5cceee-zQHvif/artifact-emulator/SKILL.md": 384,
-    "home/.claude/skills/.trash/1796404202898-2180897-76b11e09dbc56f236df87676cb5cceee-zQHvif/artifact-emulator/look-node.md": 384,
-    "home/.claude/skills/.trash/1796404202898-2180897-76b11e09dbc56f236df87676cb5cceee-zQHvif/artifact-emulator/scripts": 448,
-    "home/.claude/skills/.trash/1796404202898-2180897-76b11e09dbc56f236df87676cb5cceee-zQHvif/artifact-emulator/scripts/auto_look.py": 384,
-    "home/.claude/skills/.trash/1796404202898-2180897-76b11e09dbc56f236df87676cb5cceee-zQHvif/artifact-emulator/scripts/auto_look_message.txt": 384,
-    "home/.claude/skills/.trash/1796404202898-2180897-76b11e09dbc56f236df87676cb5cceee-zQHvif/artifact-emulator/scripts/emulator_set.py": 384,
-    "home/.claude/skills/.trash/1796404202898-2180897-76b11e09dbc56f236df87676cb5cceee-zQHvif/artifact-emulator/scripts/saved_answers.py": 384,
     "home/.claude/skills/git-issue-workflow": 448,
     "home/.claude/skills/git-issue-workflow/SKILL.md": 384,
     "home/.config": 448,
