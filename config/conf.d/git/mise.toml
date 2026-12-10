@@ -1,0 +1,1 @@
+"~/.gitconfig/base" = { source = "gitconfig.ini", merge = true, format = "ini", template = "tera" }
