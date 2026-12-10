@@ -2,6 +2,7 @@
 opencode = "latest"
 agy = "latest"
 "forgejo:gitea/gitea-mcp" = { version = "latest", api_url = "https://gitea.com/api/v1" }
+#hermes = "latest"
 [settings]
 disable_tools = ["claude"]
 [dotfiles]
