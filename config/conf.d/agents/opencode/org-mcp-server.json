@@ -1,0 +1,11 @@
+{
+  "mcp": {
+    "org-mode": {
+      "type": "local",
+      "command": [
+        "org-mcp-server"
+      ],
+      "enabled": true
+    }
+  }
+}

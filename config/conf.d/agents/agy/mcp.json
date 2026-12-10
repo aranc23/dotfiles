@@ -14,6 +14,20 @@
         "Authorization": "Bearer {{ exec(command="~/.local/share/mise/shims/fnox -P github get GITHUB_PAT") | trim }}"
       },
       "disabled": false
+    },
+    "org-mode": {
+      "command": "org-mcp-server",
+      "args": [],
+      "env": {}
+    },
+    "notmuch": {
+      "type": "stdio",
+      "command": "uvx",
+      "args": [
+        "--prerelease=allow",
+        "mcp-server-notmuch"
+      ],
+      "env": {}
     }
   }
 }
