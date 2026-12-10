@@ -26,6 +26,7 @@ git checkout -b <type>/issue-<id>-<slug>
 ```
 - `<type>` is `fix` for bug fixes and `feat` for features/enhancements.
 - `<slug>` is a short kebab-case summary of the issue title.
+- if the repo appears to be a puppet control repo, use _ (underscore) as a separator instead of / or - so it can be interpreted as an environment.
 - Make edits locally. Then run the repo's linter and tests: on modified files and on the whole repo for the linter, and the full required test suite.
   - Find the commands in the repo's AGENTS.md/CLAUDE.md, README, CI config, or Makefile/Gemfile/package.json.
   - Example for Ruby repos: `bundle exec standardrb` and `bundle exec rspec`.
