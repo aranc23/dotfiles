@@ -278,53 +278,6 @@ url = "https://github.com/cli/cli/releases/download/v2.106.1/gh_2.106.1_windows_
 url_api = "https://api.github.com/repos/cli/cli/releases/assets/829691011"
 provenance = "github-attestations"
 
-[[tools."github:syncthing/syncthing"]]
-version = "2.2.0"
-backend = "github:syncthing/syncthing"
-specifiers = ["latest"]
-
-[tools."github:syncthing/syncthing"."platforms.linux-arm64"]
-checksum = "sha256:b318c3e4952685cc339587a5039a704e5f6c74fe39dd734b5623306f83ae4a36"
-url = "https://github.com/syncthing/syncthing/releases/download/v2.2.0/syncthing-linux-arm64-v2.2.0.tar.gz"
-url_api = "https://api.github.com/repos/syncthing/syncthing/releases/assets/849897323"
-provenance = "github-attestations"
-
-[tools."github:syncthing/syncthing"."platforms.linux-arm64-musl"]
-checksum = "sha256:b318c3e4952685cc339587a5039a704e5f6c74fe39dd734b5623306f83ae4a36"
-url = "https://github.com/syncthing/syncthing/releases/download/v2.2.0/syncthing-linux-arm64-v2.2.0.tar.gz"
-url_api = "https://api.github.com/repos/syncthing/syncthing/releases/assets/849897323"
-provenance = "github-attestations"
-
-[tools."github:syncthing/syncthing"."platforms.linux-x64"]
-checksum = "sha256:7482a95771c7ac7adf1b59dd1c471ca11ab54387c35557a209d09a7b363dcda4"
-url = "https://github.com/syncthing/syncthing/releases/download/v2.2.0/syncthing-linux-amd64-v2.2.0.tar.gz"
-url_api = "https://api.github.com/repos/syncthing/syncthing/releases/assets/849897289"
-provenance = "github-attestations"
-
-[tools."github:syncthing/syncthing"."platforms.linux-x64-musl"]
-checksum = "sha256:7482a95771c7ac7adf1b59dd1c471ca11ab54387c35557a209d09a7b363dcda4"
-url = "https://github.com/syncthing/syncthing/releases/download/v2.2.0/syncthing-linux-amd64-v2.2.0.tar.gz"
-url_api = "https://api.github.com/repos/syncthing/syncthing/releases/assets/849897289"
-provenance = "github-attestations"
-
-[tools."github:syncthing/syncthing"."platforms.macos-arm64"]
-checksum = "sha256:03b1a6e64ee32d953d3f4739e6e5134eb8ad6595045a55c1961427e47f3b73c4"
-url = "https://github.com/syncthing/syncthing/releases/download/v2.2.0/syncthing-macos-arm64-v2.2.0.zip"
-url_api = "https://api.github.com/repos/syncthing/syncthing/releases/assets/849897574"
-provenance = "github-attestations"
-
-[tools."github:syncthing/syncthing"."platforms.macos-x64"]
-checksum = "sha256:dbeed9ad6030fa4c1fbc8dd4871dd212711846346193e3ba8ff639575f60962f"
-url = "https://github.com/syncthing/syncthing/releases/download/v2.2.0/syncthing-macos-amd64-v2.2.0.zip"
-url_api = "https://api.github.com/repos/syncthing/syncthing/releases/assets/849897530"
-provenance = "github-attestations"
-
-[tools."github:syncthing/syncthing"."platforms.windows-x64"]
-checksum = "sha256:b1d231de3656f3f0160f0cac88c6652da8e568827971a7b418b2c07de3184315"
-url = "https://github.com/syncthing/syncthing/releases/download/v2.2.0/syncthing-windows-amd64-v2.2.0.zip"
-url_api = "https://api.github.com/repos/syncthing/syncthing/releases/assets/849897624"
-provenance = "github-attestations"
-
 [[tools."github:voxpupuli/jig"]]
 version = "2.5.1"
 backend = "github:voxpupuli/jig"
