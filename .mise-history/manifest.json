@@ -75,12 +75,6 @@
       "variants": []
     },
     {
-      "path": "home/.config/systemd/user/syncthing.service",
-      "autosave": true,
-      "encrypt": false,
-      "variants": []
-    },
-    {
       "path": "home/.config/zellij/config.kdl",
       "autosave": true,
       "encrypt": false,
@@ -328,7 +322,6 @@
     "home/.config/systemd": 509,
     "home/.config/systemd/user": 509,
     "home/.config/systemd/user/dev.mise.mise-history.service.d": 509,
-    "home/.config/systemd/user/syncthing.service": 384,
     "home/.config/zellij": 509,
     "home/.gemini": 509,
     "home/.gemini/antigravity": 509,
