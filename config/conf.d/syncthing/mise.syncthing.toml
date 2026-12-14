@@ -1,5 +1,5 @@
 [tools]
-github:syncthing/syncthing = "latest"
+"github:syncthing/syncthing" = "latest"
 
 [dotfiles]
 "~/.config/systemd/user/syncthing.service" = { mode = "track" }
