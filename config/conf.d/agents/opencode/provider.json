@@ -6,7 +6,7 @@
       "npm": "@ai-sdk/openai-compatible",
       "name": "llama.cpp - barracuda",
       "options": {
-        "baseURL": "http://barracuda.divms.uiowa.edu:8000/v1",
+        "baseURL": "http://localhost:8002/v1",
         "apiKey": "jaidByequiopMuasigjugNanBi"
       },
       "models": {
@@ -141,7 +141,7 @@
       "npm": "@ai-sdk/openai-compatible",
       "name": "llama.cpp - alien",
       "options": {
-        "baseURL": "http://alien.divms.uiowa.edu:8000/v1",
+        "baseURL": "http://localhost:8001/v1",
         "apiKey": "fignijovtikUkIgPobveptyeycsyomceasCi"
       },
       "models": {
@@ -242,7 +242,7 @@
       "npm": "@ai-sdk/openai-compatible",
       "name": "llama.cpp - a-lnx005",
       "options": {
-        "baseURL": "http://a-lnx005.divms.uiowa.edu:8000/v1",
+        "baseURL": "http://localhost:8000/v1",
         "apiKey": "saftipCobatNoofHeughPapnop"
       },
       "models": {
@@ -288,7 +288,7 @@
       "npm": "@ai-sdk/openai-compatible",
       "name": "llama.cpp - barracuda",
       "options": {
-        "baseURL": "http://barracuda.divms.uiowa.edu:8000/v1",
+        "baseURL": "http://localhost:8002/v1",
         "apiKey": "jaidByequiopMuasigjugNanBi"
       },
       "models": {
@@ -514,7 +514,7 @@
       "npm": "@ai-sdk/openai-compatible",
       "name": "llama.cpp - a-lnx005",
       "options": {
-        "baseURL": "http://a-lnx005.divms.uiowa.edu:8000/v1",
+        "baseURL": "http://localhost:8000/v1",
         "apiKey": "saftipCobatNoofHeughPapnop"
       },
       "models": {
@@ -614,7 +614,7 @@
       "npm": "@ai-sdk/openai-compatible",
       "name": "llama.cpp - barracuda",
       "options": {
-        "baseURL": "http://barracuda.divms.uiowa.edu:8000/v1",
+        "baseURL": "http://localhost:8002/v1",
         "apiKey": "jaidByequiopMuasigjugNanBi"
       },
       "models": {
@@ -695,7 +695,7 @@
       "npm": "@ai-sdk/openai-compatible",
       "name": "llama.cpp - alien",
       "options": {
-        "baseURL": "http://alien.divms.uiowa.edu:8000/v1",
+        "baseURL": "http://localhost:8001/v1",
         "apiKey": "fignijovtikUkIgPobveptyeycsyomceasCi"
       },
       "models": {
@@ -800,7 +800,7 @@
       "npm": "@ai-sdk/openai-compatible",
       "name": "llama.cpp - a-lnx005",
       "options": {
-        "baseURL": "http://a-lnx005.divms.uiowa.edu:8000/v1",
+        "baseURL": "http://localhost:8000/v1",
         "apiKey": "saftipCobatNoofHeughPapnop"
       },
       "models": {
@@ -900,7 +900,7 @@
       "npm": "@ai-sdk/openai-compatible",
       "name": "llama.cpp - barracuda",
       "options": {
-        "baseURL": "http://barracuda.divms.uiowa.edu:8000/v1",
+        "baseURL": "http://localhost:8002/v1",
         "apiKey": "jaidByequiopMuasigjugNanBi"
       },
       "models": {
@@ -981,7 +981,7 @@
       "npm": "@ai-sdk/openai-compatible",
       "name": "llama.cpp - alien",
       "options": {
-        "baseURL": "http://alien.divms.uiowa.edu:8000/v1",
+        "baseURL": "http://localhost:8001/v1",
         "apiKey": "fignijovtikUkIgPobveptyeycsyomceasCi"
       },
       "models": {
@@ -1086,7 +1086,7 @@
       "npm": "@ai-sdk/openai-compatible",
       "name": "llama.cpp - a-lnx005",
       "options": {
-        "baseURL": "http://a-lnx005.divms.uiowa.edu:8000/v1",
+        "baseURL": "http://localhost:8000/v1",
         "apiKey": "saftipCobatNoofHeughPapnop"
       },
       "models": {
@@ -1186,7 +1186,7 @@
       "npm": "@ai-sdk/openai-compatible",
       "name": "llama.cpp - barracuda",
       "options": {
-        "baseURL": "http://barracuda.divms.uiowa.edu:8000/v1",
+        "baseURL": "http://localhost:8002/v1",
         "apiKey": "jaidByequiopMuasigjugNanBi"
       },
       "models": {
@@ -1272,7 +1272,7 @@
       "npm": "@ai-sdk/openai-compatible",
       "name": "llama.cpp - a-lnx005",
       "options": {
-        "baseURL": "http://a-lnx005.divms.uiowa.edu:8000/v1",
+        "baseURL": "http://localhost:8000/v1",
         "apiKey": "saftipCobatNoofHeughPapnop"
       },
       "models": {
@@ -1372,7 +1372,7 @@
       "npm": "@ai-sdk/openai-compatible",
       "name": "llama.cpp - barracuda",
       "options": {
-        "baseURL": "http://barracuda.divms.uiowa.edu:8000/v1",
+        "baseURL": "http://localhost:8002/v1",
         "apiKey": "jaidByequiopMuasigjugNanBi"
       },
       "models": {
