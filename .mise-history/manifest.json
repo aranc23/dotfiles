@@ -279,6 +279,7 @@
     "config/conf.d/ssh": 448,
     "config/conf.d/ssh/mise.toml": 384,
     "config/conf.d/syncthing": 448,
+    "config/conf.d/syncthing/mise.syncthing.toml": 384,
     "config/conf.d/syncthing/mise.toml": 384,
     "config/conf.d/zfs": 448,
     "config/conf.d/zfs/mise.toml": 384,
