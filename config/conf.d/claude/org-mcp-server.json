@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "org-mode": {
+      "command": "org-mcp-server",
+      "args": [],
+      "env": {}
+    }
+  }
+}
