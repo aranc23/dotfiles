@@ -47,7 +47,7 @@
         },
         "qwen2.5-coder-7b-fim": {
           "id": "qwen2.5-coder-7b-fim",
-          "contextWindow": 4096
+          "contextWindow": 32768
         },
         "Qwen2.5.1-C7BI-Q6_K-ti": {
           "id": "Qwen2.5.1-C7BI-Q6_K-ti",
@@ -121,7 +121,7 @@
         },
         "qwen2.5-coder-7b-fim": {
           "id": "qwen2.5-coder-7b-fim",
-          "contextWindow": 4096
+          "contextWindow": 32768
         },
         "Qwen2.5.1-C7BI-Q8_0": {
           "id": "Qwen2.5.1-C7BI-Q8_0",
@@ -171,7 +171,7 @@
         },
         "qwen2.5-coder-7b-fim": {
           "id": "qwen2.5-coder-7b-fim",
-          "contextWindow": 4096
+          "contextWindow": 32768
         },
         "Qwen2.5.1-C7BI-Q6_K-ti": {
           "id": "Qwen2.5.1-C7BI-Q6_K-ti",
@@ -215,9 +215,9 @@
           "id": "Q3.5-9B-UA",
           "contextWindow": 131072
         },
-        "qwen2.5-coder-7b-fim": {
-          "id": "qwen2.5-coder-7b-fim",
-          "contextWindow": 4096
+        "qwen2.5-coder-3b-fim": {
+          "id": "qwen2.5-coder-3b-fim",
+          "contextWindow": 32768
         },
         "Qwen2.5.1-C7BI-IQ4_XS": {
           "id": "Qwen2.5.1-C7BI-IQ4_XS",
@@ -266,9 +266,9 @@
           "id": "Q3.5-9B-UA",
           "contextWindow": 131072
         },
-        "qwen2.5-coder-7b-fim": {
-          "id": "qwen2.5-coder-7b-fim",
-          "contextWindow": 4096
+        "qwen2.5-coder-3b-fim": {
+          "id": "qwen2.5-coder-3b-fim",
+          "contextWindow": 32768
         },
         "Qwen2.5.1-C7BI-IQ4_XS": {
           "id": "Qwen2.5.1-C7BI-IQ4_XS",
@@ -329,7 +329,7 @@
         },
         "qwen2.5-coder-7b-fim": {
           "id": "qwen2.5-coder-7b-fim",
-          "contextWindow": 4096
+          "contextWindow": 32768
         },
         "Qwen2.5.1-C7BI-Q6_K-ti": {
           "id": "Qwen2.5.1-C7BI-Q6_K-ti",
@@ -403,7 +403,7 @@
         },
         "qwen2.5-coder-7b-fim": {
           "id": "qwen2.5-coder-7b-fim",
-          "contextWindow": 4096
+          "contextWindow": 32768
         },
         "Qwen2.5.1-C7BI-Q8_0": {
           "id": "Qwen2.5.1-C7BI-Q8_0",
@@ -469,7 +469,7 @@
         },
         "qwen2.5-coder-7b-fim": {
           "id": "qwen2.5-coder-7b-fim",
-          "contextWindow": 4096
+          "contextWindow": 32768
         },
         "Qwen2.5.1-C7BI-Q6_K-ti": {
           "id": "Qwen2.5.1-C7BI-Q6_K-ti",
@@ -538,9 +538,9 @@
           "id": "Q3.5-9B-UA",
           "contextWindow": 131072
         },
-        "qwen2.5-coder-7b-fim": {
-          "id": "qwen2.5-coder-7b-fim",
-          "contextWindow": 4096
+        "qwen2.5-coder-3b-fim": {
+          "id": "qwen2.5-coder-3b-fim",
+          "contextWindow": 32768
         },
         "Qwen2.5.1-C7BI-IQ4_XS": {
           "id": "Qwen2.5.1-C7BI-IQ4_XS",
@@ -594,7 +594,7 @@
         },
         "qwen2.5-coder-7b-fim": {
           "id": "qwen2.5-coder-7b-fim",
-          "contextWindow": 4096
+          "contextWindow": 32768
         },
         "Qwen2.5.1-C7BI-Q8_0": {
           "id": "Qwen2.5.1-C7BI-Q8_0",
@@ -655,7 +655,7 @@
         },
         "qwen2.5-coder-7b-fim": {
           "id": "qwen2.5-coder-7b-fim",
-          "contextWindow": 4096
+          "contextWindow": 32768
         },
         "Qwen2.5.1-C7BI-Q6_K-ti": {
           "id": "Qwen2.5.1-C7BI-Q6_K-ti",
@@ -725,7 +725,7 @@
         },
         "qwen2.5-coder-7b-fim": {
           "id": "qwen2.5-coder-7b-fim",
-          "contextWindow": 4096
+          "contextWindow": 32768
         },
         "Qwen2.5.1-C7BI-Q6_K-ti": {
           "id": "Qwen2.5.1-C7BI-Q6_K-ti",
@@ -769,9 +769,9 @@
           "id": "Q3.5-9B-UA",
           "contextWindow": 131072
         },
-        "qwen2.5-coder-7b-fim": {
-          "id": "qwen2.5-coder-7b-fim",
-          "contextWindow": 4096
+        "qwen2.5-coder-3b-fim": {
+          "id": "qwen2.5-coder-3b-fim",
+          "contextWindow": 32768
         },
         "Qwen2.5.1-C7BI-IQ4_XS": {
           "id": "Qwen2.5.1-C7BI-IQ4_XS",
@@ -824,9 +824,9 @@
           "id": "Q3.5-9B-UA",
           "contextWindow": 131072
         },
-        "qwen2.5-coder-7b-fim": {
-          "id": "qwen2.5-coder-7b-fim",
-          "contextWindow": 4096
+        "qwen2.5-coder-3b-fim": {
+          "id": "qwen2.5-coder-3b-fim",
+          "contextWindow": 32768
         },
         "Qwen2.5.1-C7BI-IQ4_XS": {
           "id": "Qwen2.5.1-C7BI-IQ4_XS",
@@ -880,7 +880,7 @@
         },
         "qwen2.5-coder-7b-fim": {
           "id": "qwen2.5-coder-7b-fim",
-          "contextWindow": 4096
+          "contextWindow": 32768
         },
         "Qwen2.5.1-C7BI-Q8_0": {
           "id": "Qwen2.5.1-C7BI-Q8_0",
@@ -941,7 +941,7 @@
         },
         "qwen2.5-coder-7b-fim": {
           "id": "qwen2.5-coder-7b-fim",
-          "contextWindow": 4096
+          "contextWindow": 32768
         },
         "Qwen2.5.1-C7BI-Q6_K-ti": {
           "id": "Qwen2.5.1-C7BI-Q6_K-ti",
@@ -1011,7 +1011,7 @@
         },
         "qwen2.5-coder-7b-fim": {
           "id": "qwen2.5-coder-7b-fim",
-          "contextWindow": 4096
+          "contextWindow": 32768
         },
         "Qwen2.5.1-C7BI-Q6_K-ti": {
           "id": "Qwen2.5.1-C7BI-Q6_K-ti",
@@ -1055,9 +1055,9 @@
           "id": "Q3.5-9B-UA",
           "contextWindow": 131072
         },
-        "qwen2.5-coder-7b-fim": {
-          "id": "qwen2.5-coder-7b-fim",
-          "contextWindow": 4096
+        "qwen2.5-coder-3b-fim": {
+          "id": "qwen2.5-coder-3b-fim",
+          "contextWindow": 32768
         },
         "Qwen2.5.1-C7BI-IQ4_XS": {
           "id": "Qwen2.5.1-C7BI-IQ4_XS",
@@ -1110,9 +1110,9 @@
           "id": "Q3.5-9B-UA",
           "contextWindow": 131072
         },
-        "qwen2.5-coder-7b-fim": {
-          "id": "qwen2.5-coder-7b-fim",
-          "contextWindow": 4096
+        "qwen2.5-coder-3b-fim": {
+          "id": "qwen2.5-coder-3b-fim",
+          "contextWindow": 32768
         },
         "Qwen2.5.1-C7BI-IQ4_XS": {
           "id": "Qwen2.5.1-C7BI-IQ4_XS",
@@ -1166,7 +1166,7 @@
         },
         "qwen2.5-coder-7b-fim": {
           "id": "qwen2.5-coder-7b-fim",
-          "contextWindow": 4096
+          "contextWindow": 32768
         },
         "Qwen2.5.1-C7BI-Q8_0": {
           "id": "Qwen2.5.1-C7BI-Q8_0",
@@ -1227,7 +1227,7 @@
         },
         "qwen2.5-coder-7b-fim": {
           "id": "qwen2.5-coder-7b-fim",
-          "contextWindow": 4096
+          "contextWindow": 32768
         },
         "Qwen2.5.1-C7BI-Q6_K-ti": {
           "id": "Qwen2.5.1-C7BI-Q6_K-ti",
@@ -1296,9 +1296,9 @@
           "id": "Q3.5-9B-UA",
           "contextWindow": 131072
         },
-        "qwen2.5-coder-7b-fim": {
-          "id": "qwen2.5-coder-7b-fim",
-          "contextWindow": 4096
+        "qwen2.5-coder-3b-fim": {
+          "id": "qwen2.5-coder-3b-fim",
+          "contextWindow": 32768
         },
         "Qwen2.5.1-C7BI-IQ4_XS": {
           "id": "Qwen2.5.1-C7BI-IQ4_XS",
@@ -1352,7 +1352,7 @@
         },
         "qwen2.5-coder-7b-fim": {
           "id": "qwen2.5-coder-7b-fim",
-          "contextWindow": 4096
+          "contextWindow": 32768
         },
         "Qwen2.5.1-C7BI-Q8_0": {
           "id": "Qwen2.5.1-C7BI-Q8_0",
@@ -1413,7 +1413,7 @@
         },
         "qwen2.5-coder-7b-fim": {
           "id": "qwen2.5-coder-7b-fim",
-          "contextWindow": 4096
+          "contextWindow": 32768
         },
         "Qwen2.5.1-C7BI-Q6_K-ti": {
           "id": "Qwen2.5.1-C7BI-Q6_K-ti",
