@@ -273,6 +273,7 @@
     "config/conf.d/agents/templates": 509,
     "config/conf.d/claude": 448,
     "config/conf.d/fnox": 509,
+    "config/conf.d/git": 448,
     "config/conf.d/sops": 448,
     "config/conf.d/sops/mise.toml": 384,
     "config/conf.d/ssh": 448,
