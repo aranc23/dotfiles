@@ -75,12 +75,6 @@
       "variants": []
     },
     {
-      "path": "home/.config/systemd/user/syncthing.service",
-      "autosave": true,
-      "encrypt": false,
-      "variants": []
-    },
-    {
       "path": "home/.config/zellij/config.kdl",
       "autosave": true,
       "encrypt": false,
