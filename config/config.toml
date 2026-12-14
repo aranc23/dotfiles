@@ -34,7 +34,6 @@ node = "latest"
 gitui = "latest"
 lazyssh = "latest"
 step = "latest"
-"github:syncthing/syncthing" = "latest"
 
 [[tools.ruby]]
   version = "3"
