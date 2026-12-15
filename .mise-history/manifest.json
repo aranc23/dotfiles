@@ -283,6 +283,7 @@
     "config/conf.d/zfs": 448,
     "config/conf.d/zfs/mise.toml": 384,
     "config/config.ag.toml": 436,
+    "config/config.ical.toml": 436,
     "config/config.media.toml": 436,
     "config/config.toml": 384,
     "config/dotfiles": 509,
