@@ -158,3 +158,6 @@ which fzf 2>/dev/null >/dev/null && eval "$(fzf --bash)"
 which zoxide 2>/dev/null >/dev/null && eval "$(zoxide init bash)"
 which fnox 2>/dev/null >/dev/null && eval "$(fnox activate bash)"
 unset -f pathmunge
+
+# Hermes Agent command
+case ":$PATH:" in *":$HOME/.local/bin:"*) ;; *) export PATH="$HOME/.local/bin:$PATH" ;; esac
