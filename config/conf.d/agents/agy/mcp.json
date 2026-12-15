@@ -28,6 +28,12 @@
         "mcp-server-notmuch"
       ],
       "env": {}
+    },
+    "thunderbird": {
+      "command": "node",
+      "args": [
+        "/home/spin/commonpost-mcp/mcp-bridge.cjs"
+      ]
     }
   }
 }
