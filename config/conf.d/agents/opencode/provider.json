@@ -242,7 +242,7 @@
       "npm": "@ai-sdk/openai-compatible",
       "name": "llama.cpp - a-lnx005",
       "options": {
-        "baseURL": "http://localhost:8000/v1",
+        "baseURL": "http://localhost:8003/v1",
         "apiKey": "saftipCobatNoofHeughPapnop"
       },
       "models": {
@@ -514,7 +514,7 @@
       "npm": "@ai-sdk/openai-compatible",
       "name": "llama.cpp - a-lnx005",
       "options": {
-        "baseURL": "http://localhost:8000/v1",
+        "baseURL": "http://localhost:8003/v1",
         "apiKey": "saftipCobatNoofHeughPapnop"
       },
       "models": {
@@ -800,7 +800,7 @@
       "npm": "@ai-sdk/openai-compatible",
       "name": "llama.cpp - a-lnx005",
       "options": {
-        "baseURL": "http://localhost:8000/v1",
+        "baseURL": "http://localhost:8003/v1",
         "apiKey": "saftipCobatNoofHeughPapnop"
       },
       "models": {
@@ -1086,7 +1086,7 @@
       "npm": "@ai-sdk/openai-compatible",
       "name": "llama.cpp - a-lnx005",
       "options": {
-        "baseURL": "http://localhost:8000/v1",
+        "baseURL": "http://localhost:8003/v1",
         "apiKey": "saftipCobatNoofHeughPapnop"
       },
       "models": {
@@ -1272,7 +1272,7 @@
       "npm": "@ai-sdk/openai-compatible",
       "name": "llama.cpp - a-lnx005",
       "options": {
-        "baseURL": "http://localhost:8000/v1",
+        "baseURL": "http://localhost:8003/v1",
         "apiKey": "saftipCobatNoofHeughPapnop"
       },
       "models": {
