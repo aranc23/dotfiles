@@ -7,5 +7,5 @@ disable_tools = ["opencode", "agy"]
 "~/.claude.json/org" = { source = "org-mcp-server.json", merge = true, format = "json" }
 "~/.claude.json/notmuch" = { source = "mcp-server-notmuch.json", merge = true, format = "json" }
 "~/.claude/settings.json/org" = { source = "plugin-org-mcp-server.json", merge = true, format = "json" }
-"~/.claude/settings.json/mcp" = { source = "mcp.json", merge = true, format = "json" }
+"~/.claude.json/mcp" = { source = "mcp.json", merge = true, format = "json" }
 "~/.claude/skills/" = { mode = "track" }
