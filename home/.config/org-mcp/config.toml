@@ -1,12 +1,14 @@
 [org]
+org_todo_keywords = ["TODO", "|", "DONE", "WONTDO"]
 org_directory = "~/org/"
 org_default_notes_file = "personal.org"
 org_agenda_files = [
   "csg.org",
   "calendar.org",
   "personal.org",
+  "projects/*.org",
+  "ical/*.org",
 ]
-org_todo_keywords = ["TODO", "|", "DONE", "WONTDO"]
 # Auto-prepend :CREATED: property on capture (default: true)
 org_auto_created_property = true
 # Auto-stamp CLOSED on done transitions (default: true)
@@ -17,4 +19,4 @@ level = "info"
 file = "~/.local/share/org-mcp-server/logs/server.log"
 
 [cli]
-default_format = "plain"  # plain | json
+default_format = "plain" # plain | json
