@@ -7,7 +7,7 @@
       ],
       "env": {
         "RT_URL": "https://request.divms.uiowa.edu",
-        "RT_TOKEN": "1-173370-2cc5d529ceea4e359cdb68b4a8f09f5d"
+        "RT_TOKEN": "${RT_TOKEN}"
       }
     }
   }
