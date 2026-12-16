@@ -6,7 +6,7 @@ org_agenda_files = [
   "calendar.org",
   "personal.org",
 ]
-org_todo_keywords = ["TODO", "|", "DONE"]
+org_todo_keywords = ["TODO", "|", "DONE", "WONTDO"]
 # Auto-prepend :CREATED: property on capture (default: true)
 org_auto_created_property = true
 # Auto-stamp CLOSED on done transitions (default: true)
