@@ -319,6 +319,8 @@
     "home/.claude/skills/email-to-org-task/SKILL.md": 384,
     "home/.claude/skills/git-issue-workflow": 448,
     "home/.claude/skills/git-issue-workflow/SKILL.md": 384,
+    "home/.claude/skills/gitlab-issues-to-org": 448,
+    "home/.claude/skills/gitlab-issues-to-org/SKILL.md": 384,
     "home/.config": 448,
     "home/.config/fnox": 448,
     "home/.config/fnox/config.toml": 384,
