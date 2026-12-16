@@ -9,7 +9,7 @@ disable_tools = ["claude"]
 "~/.gemini/antigravity/skills" = { mode = "track" }
 "~/.config/opencode/skills" = { mode = "track" }
 "~/.gemini/skills" = { mode = "track" }
-"~/.config/opencode/opencode.json/org" = { source = "plugin-org-mcp-server-opencode.json", merge = true, format = "json" }
+"~/.config/opencode/opencode.json/org" = { source = "opencode/plugin.json", merge = true, format = "json" }
 "~/.config/opencode/opencode.json/mcp-git" = { source = "opencode/mcp-git.json", merge = true, format = "json" }
 "~/.config/opencode/opencode.json/formatter" = { source = "opencode/formatter.json", merge = true, format = "json" }
 "~/.config/opencode/opencode.json/lsp" = { source = "opencode/lsp.json", merge = true, format = "json" }
