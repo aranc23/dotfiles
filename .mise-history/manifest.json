@@ -315,6 +315,8 @@
     "home/.bash_profile": 384,
     "home/.claude": 448,
     "home/.claude/skills": 448,
+    "home/.claude/skills/email-to-org-task": 448,
+    "home/.claude/skills/email-to-org-task/SKILL.md": 384,
     "home/.claude/skills/git-issue-workflow": 448,
     "home/.claude/skills/git-issue-workflow/SKILL.md": 384,
     "home/.config": 448,
