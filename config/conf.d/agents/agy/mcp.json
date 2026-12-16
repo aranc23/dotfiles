@@ -34,6 +34,16 @@
       "args": [
         "/home/spin/commonpost-mcp/mcp-bridge.cjs"
       ]
+    },
+    "rt": {
+      "command": "npx",
+      "args": [
+        "mcp-server-rt"
+      ],
+      "env": {
+        "RT_URL": "https://request.divms.uiowa.edu",
+        "RT_TOKEN": "your-auth-token"
+      }
     }
   }
 }
