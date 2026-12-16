@@ -11,7 +11,7 @@ allow_plaintext_history = true
 [bootstrap.services.mise-history]
 builtin = "history-watch"
 [tools]
-age = "latest"
+age = "1.3.2"
 chezmoi = "latest"
 eza = "latest"
 fzf = "latest"
