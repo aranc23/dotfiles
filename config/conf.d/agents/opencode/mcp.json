@@ -1,0 +1,23 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "org-mode": {
+      "type": "local",
+      "command": [
+        "org-mcp-server"
+      ],
+      "enabled": true
+    },
+    "rt": {
+      "type": "local",
+      "command": [
+        "npx",
+        "mcp-server-rt"
+      ],
+      "environment": {
+        "RT_URL": "https://request.divms.uiowa.edu",
+        "RT_TOKEN": "your-auth-token"
+      }
+    }
+  }
+}
