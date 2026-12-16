@@ -39,6 +39,8 @@ Added: [YYYY-MM-DD Day HH:MM]
 
 Preferred: the org-mode MCP (`mcp__org-mode__org-capture`, load with ToolSearch). Target file `csg.org`, headline `Tasks`. If the call errors or the server is disconnected or times out, do NOT retry more than once. Fall back to a manual edit.
 
+Org MCP gotcha: `org-search` ignores `file` and has no default limit; a common word ("Tasks") returns ~62 MB and kills the connection for the rest of the session. Always pass a small `limit`, never search broad terms, and prefer `org-agenda` (states/tags filters) to look at existing TODOs. If the server is disconnected, the user must run `/mcp` to reconnect it.
+
 Fallback, manual edit of `/home/accx/org/csg.org`:
 
 - Do not `find`/grep across `~`; it is slow and times out. The path is fixed.
