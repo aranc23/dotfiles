@@ -54,7 +54,7 @@
     },
     "home-assistant": {
       "disabled": false,
-      "serverUrl": "http://homeassistant.local:8123"
+      "serverUrl": "http://172.29.254.193:8123/api/mcp"
     }
   }
 }
