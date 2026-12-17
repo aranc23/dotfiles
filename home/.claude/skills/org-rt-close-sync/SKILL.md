@@ -44,7 +44,9 @@ Closed statuses are `resolved` (mark DONE) and `rejected` or `deleted` (mark `WO
 - Do not add extra body text; CLOSED already records the date.
 - Never move or archive the entry, and never touch non-`request_tracker` entries or entries already DONE/WONTDO.
 
-Preferred: `mcp__org-mode__org-update-todo` (load via ToolSearch) if it can target the entry reliably. If it errors, is disconnected, or cannot identify the entry uniquely, retry at most once, then do a manual edit:
+Entries imported by `rt-tickets-to-org` carry a `:CREATED:` property as well as `:RT_ID:`; leave both untouched. Match on `:RT_ID:`, never on the title alone (titles can repeat, and GitLab-imported entries may mention the same RT URL in their body but lack the `request_tracker` tag, so they are not candidates).
+
+Preferred: `mcp__org-mode__org-update-todo` (load via ToolSearch; check its schema for how it identifies an entry) if it can target the entry reliably. If it errors, is disconnected, or cannot identify the entry uniquely, retry at most once, then do a manual edit:
 
 - One short python script that re-reads the file, locates each headline by exact line text AND confirms the `RT_ID` matches the ticket, asserts the line currently starts with `** TODO `, replaces it, inserts the CLOSED line, and writes everything else byte for byte unchanged.
 - Print before/after of the touched lines to verify.
