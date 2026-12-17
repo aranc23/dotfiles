@@ -44,6 +44,13 @@
         "RT_URL": "https://request.divms.uiowa.edu",
         "RT_TOKEN": "your-auth-token"
       }
+    },
+    "tesserae": {
+      "command": "tesserae-mcp",
+      "env": {
+        "TESSERAE_URL": "http://172.29.254.193:8765",
+        "TESSERAE_MCP_TOKEN": "475a5c3a24c7ab28ec3d45b7adea8ae5"
+      }
     }
   }
 }
