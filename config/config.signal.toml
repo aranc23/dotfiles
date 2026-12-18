@@ -1,0 +1,2 @@
+[tools]
+"github:AsamK/signal-cli" = { version = "latest", asset_pattern = "signal-cli-*-Linux-native.tar.gz", bin = "signal-cli" }

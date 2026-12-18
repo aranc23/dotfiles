@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "rt": {
+      "command": "npx",
+      "args": [
+        "mcp-server-rt"
+      ],
+      "env": {
+        "RT_URL": "https://request.divms.uiowa.edu",
+        "RT_TOKEN": "${RT_TOKEN}"
+      }
+    }
+  }
+}

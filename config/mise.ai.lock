@@ -99,3 +99,9 @@ specifiers = ["latest"]
 
 [tools.opencode.options]
 allow_builds = '["@opencode/cli"]'
+
+[[tools."pipx:tesserae-mcp"]]
+version = "0.25.0"
+backend = "pipx:tesserae-mcp"
+specifiers = ["latest"]
+uv = { path = "locks/mise.ai/pipx-tesserae-mcp/0.25.0", digest = "sha256:57bbd8928892dfa80ba07e3dc0ff4f0e9cc89088e9f051ea4542a6398d61839e" }
