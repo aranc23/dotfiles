@@ -192,6 +192,12 @@
       "variants": []
     },
     {
+      "path": "home/bin/ical2org-normal.py",
+      "autosave": true,
+      "encrypt": false,
+      "variants": []
+    },
+    {
       "path": "home/bin/keychaintmux",
       "autosave": true,
       "encrypt": false,
@@ -358,6 +364,7 @@
     "home/.ssh/mac-test-net.sh": 448,
     "home/.tmux.conf": 384,
     "home/bin": 448,
+    "home/bin/ical2org-normal.py": 448,
     "home/bin/keychaintmux": 448,
     "home/bin/org-sync": 488,
     "home/bin/zfsmgr-send-all": 448,
