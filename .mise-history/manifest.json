@@ -186,6 +186,12 @@
       "variants": []
     },
     {
+      "path": "home/bin/ical2org-normal.py",
+      "autosave": true,
+      "encrypt": false,
+      "variants": []
+    },
+    {
       "path": "home/bin/keychaintmux",
       "autosave": true,
       "encrypt": false,
@@ -319,6 +325,10 @@
     "home/.claude/skills/gitlab-issues-to-org/SKILL.md": 384,
     "home/.claude/skills/org-gitlab-close-sync": 448,
     "home/.claude/skills/org-gitlab-close-sync/SKILL.md": 384,
+    "home/.claude/skills/org-rt-close-sync": 448,
+    "home/.claude/skills/org-rt-close-sync/SKILL.md": 384,
+    "home/.claude/skills/rt-tickets-to-org": 448,
+    "home/.claude/skills/rt-tickets-to-org/SKILL.md": 384,
     "home/.config": 448,
     "home/.config/fnox": 448,
     "home/.config/fnox/config.toml": 384,
@@ -350,6 +360,7 @@
     "home/.ssh/mac-test-net.sh": 448,
     "home/.tmux.conf": 384,
     "home/bin": 448,
+    "home/bin/ical2org-normal.py": 448,
     "home/bin/keychaintmux": 448,
     "home/bin/org-sync": 488,
     "home/bin/zfsmgr-send-all": 448,
