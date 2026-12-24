@@ -5,12 +5,13 @@ sops.age_key_file = "~/.config/mise/age.txt"
 sops.rops = false
 sops.strict = false
 self_update.auto=true
+experimental = true
 [settings.history]
 allow_plaintext_history = true
 [bootstrap.services.mise-history]
 builtin = "history-watch"
 [tools]
-age = "latest"
+age = "1.3.2"
 chezmoi = "latest"
 eza = "latest"
 fzf = "latest"
@@ -47,7 +48,6 @@ step = "latest"
 "~/.config/mise" = { mode = "track" }
 "~/.config/org-mcp/config.toml" = { mode = "track" }
 "~/.config/zellij/config.kdl" = { mode = "track" }
-"~/.gitconfig/base" = { source = "dotfiles/.gitconfig", merge = true, format = "ini", template = "tera" }
 "~/.muttrc" = { mode = "track" }
 "~/.notmuch-config" = { mode = "track" }
 "~/.perltidyrc" = { mode = "track" }
@@ -56,6 +56,7 @@ step = "latest"
 "~/bin/diskuser" = { mode = "track" }
 "~/bin/docker-volume-dump" = { mode = "track" }
 "~/bin/git-prompt.sh" = { mode = "track" }
+"~/bin/ical2org-normal.py" = { mode = "track" }
 "~/bin/keychaintmux" = { mode = "track" }
 "~/bin/keyctl-token-helper" = { mode = "track", encrypt = false, allow_plaintext = true }
 "~/bin/lxc-exporter" = { mode = "track" }

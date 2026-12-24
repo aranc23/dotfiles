@@ -6,11 +6,7 @@ export PATH="${PATH}:/usr/local/bin"
 [ -f $HOME/.keychain/$HOSTNAME-sh ] && \
         . $HOME/.keychain/$HOSTNAME-sh
 
-EXCLUDE=""
-for x in send snapshot remote destination; do
-    EXCLUDE="${EXCLUDE} -x zfsmgmt:${x}"
-done
-
 eval "$(${HOME}/.local/bin/mise activate bash)"
 
-zfsmgr send all --lock-file ~/.zfsmgr-send-all.lock --lock --lock-wait 14400 --zfs-binary /usr/sbin/zfs --verbose recv -x mountpoint --unmount $EXCLUDE $*
+zfsmgr send all --lock-file ~/.zfsmgr.lock --lock --lock-wait 14400 --zfs-binary /usr/sbin/zfs --verbose recv --unmount $*
+zfsmgr recv all --lock-file ~/.zfsmgr.lock --lock --lock-wait 14400 --zfs-binary /usr/sbin/zfs --verbose recv --unmount $*
