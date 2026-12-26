@@ -310,6 +310,7 @@
     "config/locks/mise.ai/pipx-tesserae-mcp/0.25.0/pyproject.toml": 384,
     "config/locks/mise.ai/pipx-tesserae-mcp/0.25.0/uv.lock": 384,
     "config/locks/npm-mcp-remote": 509,
+    "config/locks/npm-mcp-remote/0.19.1": 509,
     "config/locks/npm-mcp-remote/0.19.1/aube-lock.yaml": 384,
     "config/locks/npm-mcp-remote/0.19.1/package.json": 384,
     "config/mise.ag.lock": 384,
