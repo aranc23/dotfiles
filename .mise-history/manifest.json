@@ -321,6 +321,7 @@
     "config/mise.lock": 384,
     "config/mise.mb.lock": 384,
     "config/mise.org.lock": 384,
+    "config/mise.toml": 384,
     "config/mise.zfs.lock": 384,
     "home/.bao": 384,
     "home/.bash_profile": 384,
