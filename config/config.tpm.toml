@@ -1,0 +1,5 @@
+[tools]
+# Release tarball ships several executables:
+#   ssh-tpm-agent, ssh-tpm-add, ssh-tpm-keygen (and ssh-tpm-hostkeys)
+"github:Foxboron/ssh-tpm-agent" = "v0.9.0"
+"github:Foxboron/age-plugin-tpm" = "latest"
