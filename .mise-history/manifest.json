@@ -297,6 +297,7 @@
     "config/config.ag.toml": 436,
     "config/config.media.toml": 436,
     "config/config.toml": 384,
+    "config/config.tpm.toml": 384,
     "config/dotfiles": 509,
     "config/dotfiles/.gitkeep": 384,
     "config/locks": 509,
