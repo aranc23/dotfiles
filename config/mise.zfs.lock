@@ -8,6 +8,6 @@ backend = "cargo:httm"
 specifiers = ["latest"]
 
 [[tools."gem:zfs_mgmt"]]
-version = "0.10.1"
+version = "0.11.0"
 backend = "gem:zfs_mgmt"
-specifiers = ["0.10.1"]
+specifiers = ["latest"]
