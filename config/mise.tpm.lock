@@ -3,7 +3,7 @@
 lockfile_version = 5
 
 [[tools."github:Foxboron/age-plugin-tpm"]]
-version = "1.0.1"
+version = "1.1.0"
 backend = "github:Foxboron/age-plugin-tpm"
 specifiers = ["latest"]
 unsupported_platforms = [
@@ -13,28 +13,28 @@ unsupported_platforms = [
 ]
 
 [tools."github:Foxboron/age-plugin-tpm"."platforms.linux-arm64"]
-checksum = "sha256:0b5c1e344e8c681a9bfdd64cf0b6f141d36962f12791a2a6178eaeb1a2ce62a1"
+checksum = "sha256:86913ea456c3d9dcd5cf1410ab52c358af5baca77c6e9f05cfd00205b344638a"
 checksum_source = "mise-versions"
-url = "https://github.com/Foxboron/age-plugin-tpm/releases/download/v1.0.1/age-plugin-tpm-v1.0.1-linux-arm64.tar.gz"
-url_api = "https://api.github.com/repos/Foxboron/age-plugin-tpm/releases/assets/345370818"
+url = "https://github.com/Foxboron/age-plugin-tpm/releases/download/v1.1.0/age-plugin-tpm-v1.1.0-linux-arm64.tar.gz"
+url_api = "https://api.github.com/repos/Foxboron/age-plugin-tpm/releases/assets/924920902"
 
 [tools."github:Foxboron/age-plugin-tpm"."platforms.linux-arm64-musl"]
-checksum = "sha256:0b5c1e344e8c681a9bfdd64cf0b6f141d36962f12791a2a6178eaeb1a2ce62a1"
+checksum = "sha256:86913ea456c3d9dcd5cf1410ab52c358af5baca77c6e9f05cfd00205b344638a"
 checksum_source = "mise-versions"
-url = "https://github.com/Foxboron/age-plugin-tpm/releases/download/v1.0.1/age-plugin-tpm-v1.0.1-linux-arm64.tar.gz"
-url_api = "https://api.github.com/repos/Foxboron/age-plugin-tpm/releases/assets/345370818"
+url = "https://github.com/Foxboron/age-plugin-tpm/releases/download/v1.1.0/age-plugin-tpm-v1.1.0-linux-arm64.tar.gz"
+url_api = "https://api.github.com/repos/Foxboron/age-plugin-tpm/releases/assets/924920902"
 
 [tools."github:Foxboron/age-plugin-tpm"."platforms.linux-x64"]
-checksum = "sha256:ba5930cef12998e1bf5e979bcbb45e4e4cefdac773144b57f7e9e391c8c7e3fe"
+checksum = "sha256:22781aa53d36bd5336f0ab86f6c5b8c11c619d232729b77e512bd9a9555964c0"
 checksum_source = "mise-versions"
-url = "https://github.com/Foxboron/age-plugin-tpm/releases/download/v1.0.1/age-plugin-tpm-v1.0.1-linux-amd64.tar.gz"
-url_api = "https://api.github.com/repos/Foxboron/age-plugin-tpm/releases/assets/345370819"
+url = "https://github.com/Foxboron/age-plugin-tpm/releases/download/v1.1.0/age-plugin-tpm-v1.1.0-linux-amd64.tar.gz"
+url_api = "https://api.github.com/repos/Foxboron/age-plugin-tpm/releases/assets/924920900"
 
 [tools."github:Foxboron/age-plugin-tpm"."platforms.linux-x64-musl"]
-checksum = "sha256:ba5930cef12998e1bf5e979bcbb45e4e4cefdac773144b57f7e9e391c8c7e3fe"
+checksum = "sha256:22781aa53d36bd5336f0ab86f6c5b8c11c619d232729b77e512bd9a9555964c0"
 checksum_source = "mise-versions"
-url = "https://github.com/Foxboron/age-plugin-tpm/releases/download/v1.0.1/age-plugin-tpm-v1.0.1-linux-amd64.tar.gz"
-url_api = "https://api.github.com/repos/Foxboron/age-plugin-tpm/releases/assets/345370819"
+url = "https://github.com/Foxboron/age-plugin-tpm/releases/download/v1.1.0/age-plugin-tpm-v1.1.0-linux-amd64.tar.gz"
+url_api = "https://api.github.com/repos/Foxboron/age-plugin-tpm/releases/assets/924920900"
 
 [[tools."github:Foxboron/ssh-tpm-agent"]]
 version = "0.9.0"

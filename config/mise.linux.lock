@@ -3,7 +3,7 @@
 lockfile_version = 5
 
 [[tools."github:danielrobbins/keychain"]]
-version = "3.0.11"
+version = "3.0.12"
 backend = "github:danielrobbins/keychain"
 specifiers = ["latest"]
 
@@ -11,43 +11,43 @@ specifiers = ["latest"]
 asset_pattern = "keychain-*.pyz"
 
 [tools."github:danielrobbins/keychain"."platforms.linux-arm64"]
-checksum = "sha256:efba1abdc50a5f06694738ecd844fde6c8bd5cf34999f8d60b94859158cc0cb3"
+checksum = "sha256:dc7f389cc5fef9b4ecd21569308d1b57488f32a72dc55c29e9d15aabfccae93e"
 checksum_source = "mise-versions"
-url = "https://github.com/danielrobbins/keychain/releases/download/3.0.11/keychain-3.0.11.pyz"
-url_api = "https://api.github.com/repos/danielrobbins/keychain/releases/assets/849049253"
+url = "https://github.com/danielrobbins/keychain/releases/download/3.0.12/keychain-3.0.12.pyz"
+url_api = "https://api.github.com/repos/danielrobbins/keychain/releases/assets/904217186"
 
 [tools."github:danielrobbins/keychain"."platforms.linux-arm64-musl"]
-checksum = "sha256:efba1abdc50a5f06694738ecd844fde6c8bd5cf34999f8d60b94859158cc0cb3"
+checksum = "sha256:dc7f389cc5fef9b4ecd21569308d1b57488f32a72dc55c29e9d15aabfccae93e"
 checksum_source = "mise-versions"
-url = "https://github.com/danielrobbins/keychain/releases/download/3.0.11/keychain-3.0.11.pyz"
-url_api = "https://api.github.com/repos/danielrobbins/keychain/releases/assets/849049253"
+url = "https://github.com/danielrobbins/keychain/releases/download/3.0.12/keychain-3.0.12.pyz"
+url_api = "https://api.github.com/repos/danielrobbins/keychain/releases/assets/904217186"
 
 [tools."github:danielrobbins/keychain"."platforms.linux-x64"]
-checksum = "sha256:efba1abdc50a5f06694738ecd844fde6c8bd5cf34999f8d60b94859158cc0cb3"
+checksum = "sha256:dc7f389cc5fef9b4ecd21569308d1b57488f32a72dc55c29e9d15aabfccae93e"
 checksum_source = "mise-versions"
-url = "https://github.com/danielrobbins/keychain/releases/download/3.0.11/keychain-3.0.11.pyz"
-url_api = "https://api.github.com/repos/danielrobbins/keychain/releases/assets/849049253"
+url = "https://github.com/danielrobbins/keychain/releases/download/3.0.12/keychain-3.0.12.pyz"
+url_api = "https://api.github.com/repos/danielrobbins/keychain/releases/assets/904217186"
 
 [tools."github:danielrobbins/keychain"."platforms.linux-x64-musl"]
-checksum = "sha256:efba1abdc50a5f06694738ecd844fde6c8bd5cf34999f8d60b94859158cc0cb3"
+checksum = "sha256:dc7f389cc5fef9b4ecd21569308d1b57488f32a72dc55c29e9d15aabfccae93e"
 checksum_source = "mise-versions"
-url = "https://github.com/danielrobbins/keychain/releases/download/3.0.11/keychain-3.0.11.pyz"
-url_api = "https://api.github.com/repos/danielrobbins/keychain/releases/assets/849049253"
+url = "https://github.com/danielrobbins/keychain/releases/download/3.0.12/keychain-3.0.12.pyz"
+url_api = "https://api.github.com/repos/danielrobbins/keychain/releases/assets/904217186"
 
 [tools."github:danielrobbins/keychain"."platforms.macos-arm64"]
-checksum = "sha256:efba1abdc50a5f06694738ecd844fde6c8bd5cf34999f8d60b94859158cc0cb3"
+checksum = "sha256:dc7f389cc5fef9b4ecd21569308d1b57488f32a72dc55c29e9d15aabfccae93e"
 checksum_source = "mise-versions"
-url = "https://github.com/danielrobbins/keychain/releases/download/3.0.11/keychain-3.0.11.pyz"
-url_api = "https://api.github.com/repos/danielrobbins/keychain/releases/assets/849049253"
+url = "https://github.com/danielrobbins/keychain/releases/download/3.0.12/keychain-3.0.12.pyz"
+url_api = "https://api.github.com/repos/danielrobbins/keychain/releases/assets/904217186"
 
 [tools."github:danielrobbins/keychain"."platforms.macos-x64"]
-checksum = "sha256:efba1abdc50a5f06694738ecd844fde6c8bd5cf34999f8d60b94859158cc0cb3"
+checksum = "sha256:dc7f389cc5fef9b4ecd21569308d1b57488f32a72dc55c29e9d15aabfccae93e"
 checksum_source = "mise-versions"
-url = "https://github.com/danielrobbins/keychain/releases/download/3.0.11/keychain-3.0.11.pyz"
-url_api = "https://api.github.com/repos/danielrobbins/keychain/releases/assets/849049253"
+url = "https://github.com/danielrobbins/keychain/releases/download/3.0.12/keychain-3.0.12.pyz"
+url_api = "https://api.github.com/repos/danielrobbins/keychain/releases/assets/904217186"
 
 [tools."github:danielrobbins/keychain"."platforms.windows-x64"]
-checksum = "sha256:efba1abdc50a5f06694738ecd844fde6c8bd5cf34999f8d60b94859158cc0cb3"
+checksum = "sha256:dc7f389cc5fef9b4ecd21569308d1b57488f32a72dc55c29e9d15aabfccae93e"
 checksum_source = "mise-versions"
-url = "https://github.com/danielrobbins/keychain/releases/download/3.0.11/keychain-3.0.11.pyz"
-url_api = "https://api.github.com/repos/danielrobbins/keychain/releases/assets/849049253"
+url = "https://github.com/danielrobbins/keychain/releases/download/3.0.12/keychain-3.0.12.pyz"
+url_api = "https://api.github.com/repos/danielrobbins/keychain/releases/assets/904217186"

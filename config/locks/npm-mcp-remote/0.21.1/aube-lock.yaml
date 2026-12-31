@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       mcp-remote:
-        specifier: 0.19.1
-        version: 0.19.1
+        specifier: 0.21.1
+        version: 0.21.1
 
 packages:
 
@@ -44,8 +44,8 @@ packages:
     resolution: {integrity: sha512-e6rvdUCiQCAuumZslxRJWR/Doq4VpPR82kqclvcS0efgt430SlGIk05vdCN58+VrzgtIcfNODjozVielycD4Sw==}
     engines: {node: '>=16'}
 
-  mcp-remote@0.19.1:
-    resolution: {integrity: sha512-RLeaQ84XIgeZV9x1GLKNyA+tmFEDE4bnoROkYDlwyfvsQxb3pTN7GJOnpmzki0C5hGWTTAVVPGSayFLjxaRCjA==}
+  mcp-remote@0.21.1:
+    resolution: {integrity: sha512-WkWAR9NRRcm/sw7iQTKRhVCiftAkaCqEiP34rnLh9nMoC2tNtI+qzetHBGwiHOsJiRwimUA/bv3aRSMx8khPAw==}
     hasBin: true
 
   open@10.2.0:
@@ -92,7 +92,7 @@ snapshots:
     dependencies:
       is-inside-container: 1.0.0
 
-  mcp-remote@0.19.1:
+  mcp-remote@0.21.1:
     dependencies:
       open: 10.2.0
       strict-url-sanitise: 0.0.1
