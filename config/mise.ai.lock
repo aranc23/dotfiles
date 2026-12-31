@@ -3,53 +3,53 @@
 lockfile_version = 3
 
 [[tools.agy]]
-version = "1.6.4"
+version = "1.6.6"
 backend = "aqua:google-antigravity/antigravity-cli"
 specifiers = ["latest"]
 
 [tools.agy."platforms.linux-arm64"]
-checksum = "sha256:eeade1b2b4f13bb950c1eceea202ba3ed3476ddc09a356ee442c711293361564"
+checksum = "sha256:5b29ea903b311672f3fc9cd36f53869a4cd8fe61cc31f4682394bf80425e9cdd"
 checksum_source = "mise-versions"
-url = "https://github.com/google-antigravity/antigravity-cli/releases/download/1.6.4/agy_cli_linux_arm64.tar.gz"
-url_api = "https://api.github.com/repos/google-antigravity/antigravity-cli/releases/assets/932308968"
+url = "https://github.com/google-antigravity/antigravity-cli/releases/download/1.6.6/agy_cli_linux_arm64.tar.gz"
+url_api = "https://api.github.com/repos/google-antigravity/antigravity-cli/releases/assets/969529275"
 
 [tools.agy."platforms.linux-arm64-musl"]
-checksum = "sha256:eeade1b2b4f13bb950c1eceea202ba3ed3476ddc09a356ee442c711293361564"
+checksum = "sha256:5b29ea903b311672f3fc9cd36f53869a4cd8fe61cc31f4682394bf80425e9cdd"
 checksum_source = "mise-versions"
-url = "https://github.com/google-antigravity/antigravity-cli/releases/download/1.6.4/agy_cli_linux_arm64.tar.gz"
-url_api = "https://api.github.com/repos/google-antigravity/antigravity-cli/releases/assets/932308968"
+url = "https://github.com/google-antigravity/antigravity-cli/releases/download/1.6.6/agy_cli_linux_arm64.tar.gz"
+url_api = "https://api.github.com/repos/google-antigravity/antigravity-cli/releases/assets/969529275"
 
 [tools.agy."platforms.linux-x64"]
-checksum = "sha256:67034c90fbd89a50bf474a1031c2aef8a4af9233ee9bab085a103636cd417ff0"
-url = "https://github.com/google-antigravity/antigravity-cli/releases/download/1.6.4/agy_cli_linux_x64.tar.gz"
-url_api = "https://api.github.com/repos/google-antigravity/antigravity-cli/releases/assets/932308958"
+checksum = "sha256:8a08c31c539213dea27050f72fc2cb040c22c98c7ad16a21d3c392b6fd76a163"
+url = "https://github.com/google-antigravity/antigravity-cli/releases/download/1.6.6/agy_cli_linux_x64.tar.gz"
+url_api = "https://api.github.com/repos/google-antigravity/antigravity-cli/releases/assets/969529262"
 
 [tools.agy."platforms.linux-x64-musl"]
-checksum = "sha256:67034c90fbd89a50bf474a1031c2aef8a4af9233ee9bab085a103636cd417ff0"
+checksum = "sha256:8a08c31c539213dea27050f72fc2cb040c22c98c7ad16a21d3c392b6fd76a163"
 checksum_source = "mise-versions"
-url = "https://github.com/google-antigravity/antigravity-cli/releases/download/1.6.4/agy_cli_linux_x64.tar.gz"
-url_api = "https://api.github.com/repos/google-antigravity/antigravity-cli/releases/assets/932308958"
+url = "https://github.com/google-antigravity/antigravity-cli/releases/download/1.6.6/agy_cli_linux_x64.tar.gz"
+url_api = "https://api.github.com/repos/google-antigravity/antigravity-cli/releases/assets/969529262"
 
 [tools.agy."platforms.macos-arm64"]
-checksum = "sha256:3efb2d78bd8f0d22fa8114b04c915b242511fe7c857ebba16ab70a7126fa5ad8"
+checksum = "sha256:1fd3af21a26eea3b43843e65047cc7be3d8fe6b4abb937ee561184bcb1745c8a"
 checksum_source = "mise-versions"
-url = "https://github.com/google-antigravity/antigravity-cli/releases/download/1.6.4/agy_cli_mac_arm64.tar.gz"
-url_api = "https://api.github.com/repos/google-antigravity/antigravity-cli/releases/assets/932308962"
+url = "https://github.com/google-antigravity/antigravity-cli/releases/download/1.6.6/agy_cli_mac_arm64.tar.gz"
+url_api = "https://api.github.com/repos/google-antigravity/antigravity-cli/releases/assets/969529250"
 
 [tools.agy."platforms.macos-x64"]
-checksum = "sha256:9429e0cc40d6c7cca1318101afb1896cfd5ac841b27ae7100b5293fa034ef5d7"
+checksum = "sha256:8e247dba19afeb5a7e2939e4ea731f95647787f956a3c4a35ffe104e2ae0bbbe"
 checksum_source = "mise-versions"
-url = "https://github.com/google-antigravity/antigravity-cli/releases/download/1.6.4/agy_cli_mac_x64.tar.gz"
-url_api = "https://api.github.com/repos/google-antigravity/antigravity-cli/releases/assets/932308967"
+url = "https://github.com/google-antigravity/antigravity-cli/releases/download/1.6.6/agy_cli_mac_x64.tar.gz"
+url_api = "https://api.github.com/repos/google-antigravity/antigravity-cli/releases/assets/969529273"
 
 [tools.agy."platforms.windows-x64"]
-checksum = "sha256:a8b1416142140342d262122c5047fc48a34d7dd8f9f0eb13f7454a5f528b1883"
+checksum = "sha256:60442ffcdf559a79ac4f3ec1566fecd85ae2fd909e69d7b44c64992516b5738b"
 checksum_source = "mise-versions"
-url = "https://github.com/google-antigravity/antigravity-cli/releases/download/1.6.4/agy_cli_windows_x64.zip"
-url_api = "https://api.github.com/repos/google-antigravity/antigravity-cli/releases/assets/932308959"
+url = "https://github.com/google-antigravity/antigravity-cli/releases/download/1.6.6/agy_cli_windows_x64.zip"
+url_api = "https://api.github.com/repos/google-antigravity/antigravity-cli/releases/assets/969529265"
 
 [[tools."forgejo:gitea/gitea-mcp"]]
-version = "1.14.0"
+version = "1.15.0"
 backend = "forgejo:gitea/gitea-mcp"
 specifiers = ["latest"]
 
@@ -57,39 +57,39 @@ specifiers = ["latest"]
 api_url = "https://gitea.com/api/v1"
 
 [tools."forgejo:gitea/gitea-mcp"."platforms.linux-arm64"]
-checksum = "sha256:5824a129377fa1ef683d399c86b7126d1cf0a444eedc46fe6509381e0b149382"
-url = "https://gitea.com/gitea/gitea-mcp/releases/download/v1.14.0/gitea-mcp_Linux_arm64.tar.gz"
-url_api = "https://gitea.com/attachments/8d79b81c-f6e0-4329-9ea4-e5d6dafa6fc0"
+checksum = "sha256:6517dc79d0ec1c928bf909dd23193db8e9d39f4e6c9a32aab073e424aeb5c74d"
+url = "https://gitea.com/gitea/gitea-mcp/releases/download/v1.15.0/gitea-mcp_Linux_arm64.tar.gz"
+url_api = "https://gitea.com/attachments/cc27fac9-b362-42d0-9aa2-7eca42d5e49b"
 
 [tools."forgejo:gitea/gitea-mcp"."platforms.linux-arm64-musl"]
-checksum = "sha256:5824a129377fa1ef683d399c86b7126d1cf0a444eedc46fe6509381e0b149382"
-url = "https://gitea.com/gitea/gitea-mcp/releases/download/v1.14.0/gitea-mcp_Linux_arm64.tar.gz"
-url_api = "https://gitea.com/attachments/8d79b81c-f6e0-4329-9ea4-e5d6dafa6fc0"
+checksum = "sha256:6517dc79d0ec1c928bf909dd23193db8e9d39f4e6c9a32aab073e424aeb5c74d"
+url = "https://gitea.com/gitea/gitea-mcp/releases/download/v1.15.0/gitea-mcp_Linux_arm64.tar.gz"
+url_api = "https://gitea.com/attachments/cc27fac9-b362-42d0-9aa2-7eca42d5e49b"
 
 [tools."forgejo:gitea/gitea-mcp"."platforms.linux-x64"]
-checksum = "sha256:38936d2c533e956caa70e986c3698f4923c57bde4c12c5b1aff59e30d3943656"
-url = "https://gitea.com/gitea/gitea-mcp/releases/download/v1.14.0/gitea-mcp_Linux_x86_64.tar.gz"
-url_api = "https://gitea.com/attachments/a930d686-4116-43d8-8acb-6546afba418f"
+checksum = "sha256:da025fec9378f4c013b190780835c7eddc55840989c0025f042dcbb5038783da"
+url = "https://gitea.com/gitea/gitea-mcp/releases/download/v1.15.0/gitea-mcp_Linux_x86_64.tar.gz"
+url_api = "https://gitea.com/attachments/3fe982d9-a6e9-41cc-98f3-e3ad802100c3"
 
 [tools."forgejo:gitea/gitea-mcp"."platforms.linux-x64-musl"]
-checksum = "sha256:38936d2c533e956caa70e986c3698f4923c57bde4c12c5b1aff59e30d3943656"
-url = "https://gitea.com/gitea/gitea-mcp/releases/download/v1.14.0/gitea-mcp_Linux_x86_64.tar.gz"
-url_api = "https://gitea.com/attachments/a930d686-4116-43d8-8acb-6546afba418f"
+checksum = "sha256:da025fec9378f4c013b190780835c7eddc55840989c0025f042dcbb5038783da"
+url = "https://gitea.com/gitea/gitea-mcp/releases/download/v1.15.0/gitea-mcp_Linux_x86_64.tar.gz"
+url_api = "https://gitea.com/attachments/3fe982d9-a6e9-41cc-98f3-e3ad802100c3"
 
 [tools."forgejo:gitea/gitea-mcp"."platforms.macos-arm64"]
-checksum = "sha256:9d619ef5d2046ea050bcf4bad06da5a141afbb130b0e34b0f2e777aeb71bc656"
-url = "https://gitea.com/gitea/gitea-mcp/releases/download/v1.14.0/gitea-mcp_Darwin_arm64.tar.gz"
-url_api = "https://gitea.com/attachments/b8df67fb-33a6-41a6-b4d2-fd150105374a"
+checksum = "sha256:7a738026e18557b93fa5229593b297a11a72a0775f521a205edcd1628d447053"
+url = "https://gitea.com/gitea/gitea-mcp/releases/download/v1.15.0/gitea-mcp_Darwin_arm64.tar.gz"
+url_api = "https://gitea.com/attachments/740f7be6-1a9f-449c-9cb3-8d22c01e8d38"
 
 [tools."forgejo:gitea/gitea-mcp"."platforms.macos-x64"]
-checksum = "sha256:6bc417919b307b6f68590daeba442967dc32b7b63360bc8865df1ff4075f2631"
-url = "https://gitea.com/gitea/gitea-mcp/releases/download/v1.14.0/gitea-mcp_Darwin_x86_64.tar.gz"
-url_api = "https://gitea.com/attachments/1eecc7a9-bf5b-4f4a-a874-cc9a78b21a46"
+checksum = "sha256:2729b962a4c6c847d5e32d12230fa872f68ef262316d67186e7d9c7382d650e0"
+url = "https://gitea.com/gitea/gitea-mcp/releases/download/v1.15.0/gitea-mcp_Darwin_x86_64.tar.gz"
+url_api = "https://gitea.com/attachments/726cebb8-c532-4460-a156-0d673697dffd"
 
 [tools."forgejo:gitea/gitea-mcp"."platforms.windows-x64"]
-checksum = "sha256:c9ebfe07099e33630cf386222f3ffb34924d373b38b088aa18f6e7c1c38ca29c"
-url = "https://gitea.com/gitea/gitea-mcp/releases/download/v1.14.0/gitea-mcp_Windows_x86_64.zip"
-url_api = "https://gitea.com/attachments/320cadae-28a5-47d2-a667-a56e7fab3fbb"
+checksum = "sha256:df00320cda8d815da6a1ede6e6955daf2ad64bade2d4bc41827a0cdc58a54b40"
+url = "https://gitea.com/gitea/gitea-mcp/releases/download/v1.15.0/gitea-mcp_Windows_x86_64.zip"
+url_api = "https://gitea.com/attachments/d196ef4b-d053-48f6-ae72-aa026243478c"
 
 [[tools.opencode]]
 version = "2.4.4"
